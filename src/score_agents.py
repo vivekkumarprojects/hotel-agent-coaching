@@ -1,4 +1,4 @@
-"""Step 3: a local LLM (Ollama) scores the agent on 7 skills, one question at a time."""
+"""Step 3: a local LLM (Ollama) checks what the agent did, one skill at a time."""
 import json
 import subprocess
 import sys
@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Literal
 
 import requests
-from pydantic import BaseModel, ValidationError
+from pydantic import BaseModel, ValidationError, create_model
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import config
@@ -21,21 +21,22 @@ class Outcome(BaseModel):
     outcome: Literal["booking", "paid_upgrade_or_extra", "saved_as_credit_or_new_date", "lost", "no_sales_chance"]
 
 
-class SkillScore(BaseModel):
-    reasoning: str
-    result: Literal["Good", "Missed", "Not needed"]
-    quote: str
+class Objection(BaseModel):
+    customer_quote: str
+    customer_objected: bool
+
+
+class Advice(BaseModel):
     say_instead: str
 
 
-def skill_question(s):
-    return (f"Judge one skill only: {s['skill']}.\n"
-            f"- Good: {s['good']}.\n- Missed: {s['missed']}.\n"
-            f"- Not needed: {s.get('not_needed', 'the call gave no chance to use this skill')}.\n"
-            "reasoning: one sentence on what the agent did.\n"
-            "quote: one short exact quote from the transcript that shows it, without the speaker name. Empty if Not needed.\n"
-            "say_instead: only if Missed, one natural sentence the agent could have said at that moment, using only facts "
-            "from the call. Otherwise empty.")
+def checks_model(n):
+    """One quote and one true/false answer per action. The quote comes first, so the answer rests on it."""
+    fields = {}
+    for i in range(1, n + 1):
+        fields[f"quote_{i}"] = (str, ...)
+        fields[f"done_{i}"] = (bool, ...)
+    return create_model("Checks", **fields)
 
 
 def start_ollama():
@@ -64,37 +65,64 @@ def ask(transcript, question, model, attempt):
     return model.model_validate_json(r.json()["message"]["content"])
 
 
-def ask_checked(transcript, question, model, turns, get_quote, tries=3):
-    """Ask again if the answer is broken or its quote is not in the call. Keeps the last valid answer."""
+def ask_checked(transcript, question, model, is_ok=lambda a: True, tries=3):
+    """Ask again if the answer is broken or fails its check. Returns the last valid answer, and whether it passed."""
     answer = None
     for attempt in range(tries):
         try:
             answer = ask(transcript, question, model, attempt)
         except (ValidationError, requests.RequestException):
             continue
-        quote = get_quote(answer)
-        if quote is None or quote_is_real(quote, turns):
+        if is_ok(answer):
             return answer, True
+    if answer is None:
+        raise RuntimeError("the model gave no valid answer")
     return answer, False
+
+
+def score_skill(transcript, turns, skill):
+    checks = skill["checks"]
+    question = (f"Skill: {skill['skill']}. Did the agent do these things?\n"
+                + "\n".join(f"{i}. The agent {c['test']}." for i, c in enumerate(checks, 1))
+                + "\nFor each number, give quote_N (the agent's exact words, or \"none\") and then done_N (true or false).")
+
+    def proven(a, i):
+        return getattr(a, f"done_{i}") and quote_is_real(getattr(a, f"quote_{i}"), turns, "Agent")
+
+    numbers = range(1, len(checks) + 1)
+    a, _ = ask_checked(transcript, question, checks_model(len(checks)),
+                       lambda a: all(proven(a, i) or not getattr(a, f"done_{i}") for i in numbers))
+    # No exact agent quote, no credit.
+    return [dict(label=c["label"], done=proven(a, i), quote=getattr(a, f"quote_{i}") if proven(a, i) else "")
+            for i, c in enumerate(checks, 1)]
 
 
 def score_call(turns):
     transcript = "\n".join(f"{t['speaker']}: {t['text']}" for t in turns)
-    outcome, ok = ask_checked(transcript, config.OUTCOME_PROMPT.read_text(encoding="utf-8"), Outcome, turns,
-                              lambda a: a.outcome_quote)
-    if outcome is None:
-        raise RuntimeError("no valid outcome")
+    outcome, ok = ask_checked(transcript, config.OUTCOME_PROMPT.read_text(encoding="utf-8"), Outcome,
+                              lambda a: quote_is_real(a.outcome_quote, turns))
     result = {**outcome.model_dump(), "outcome_quote_real": ok, "skills": []}
-    for s in json.loads(config.SKILLS.read_text(encoding="utf-8")):
-        a, ok = ask_checked(transcript, skill_question(s), SkillScore, turns,
-                            lambda a: None if a.result == "Not needed" else a.quote)
-        if a is None:
-            raise RuntimeError(f"no valid score for {s['skill']}")
-        row = dict(skill=s["skill"], quote_real=ok, **a.model_dump())
-        if a.result != "Missed":
-            row["say_instead"] = ""
-        if a.result == "Not needed":
-            row["quote"] = ""
+    objection, real = ask_checked(transcript, "Did the customer push back or worry about a price, fee, rule or timing? "
+                                  "Copy the customer's exact words as customer_quote, or write \"none\". Then answer customer_objected. "
+                                  "A plain question is not an objection.", Objection,
+                                  lambda a: not a.customer_objected or quote_is_real(a.customer_quote, turns, "Customer"))
+    objected = objection.customer_objected and real
+    for skill in json.loads(config.SKILLS.read_text(encoding="utf-8")):
+        reason = outcome.call_reason
+        needed = (reason in skill.get("only_if_reason", [reason]) and reason not in skill.get("not_if_reason", [])
+                  and (skill.get("only_if") != "objection" or objected))
+        row = dict(skill=skill["skill"], result="Not needed", checks=[], say_instead="",
+                   customer_said=objection.customer_quote if skill.get("only_if") and needed else "")
+        if needed:
+            row["checks"] = score_skill(transcript, turns, skill)
+            done = sum(c["done"] for c in row["checks"])
+            row["result"] = "Good" if done == len(row["checks"]) else "Partly" if done else "Missed"
+            if row["result"] != "Good":
+                gap = next(t["test"] for t, c in zip(skill["checks"], row["checks"]) if not c["done"])
+                advice, _ = ask_checked(transcript, f"The agent never did this: {gap}.\nWrite say_instead: one short, natural "
+                                        "sentence the agent could have said in this call to do it. Speak to the customer directly. "
+                                        "Do not invent prices or services.", Advice, lambda a: len(a.say_instead) > 15)
+                row["say_instead"] = advice.say_instead
         result["skills"].append(row)
     return result
 
@@ -114,8 +142,8 @@ def main():
             print(f"{i}/{len(calls)} {c['call_id']} FAILED: {e}", flush=True)
             continue
         path.write_text(json.dumps({"call_id": c["call_id"], **stamp, **scores}, indent=1), encoding="utf-8")
-        missed = [s["skill"] for s in scores["skills"] if s["result"] == "Missed"]
-        print(f"{i}/{len(calls)} {c['agent']} | {scores['outcome']} | missed: {', '.join(missed) or 'none'}", flush=True)
+        short = " ".join({"Good": "G", "Partly": "P", "Missed": "M", "Not needed": "-"}[s["result"]] for s in scores["skills"])
+        print(f"{i}/{len(calls)} {c['agent']} {short} {scores['outcome']}", flush=True)
 
 
 if __name__ == "__main__":
