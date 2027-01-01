@@ -1,0 +1,50 @@
+# Hotel Agent Coaching
+
+Listens to hotel call-centre calls, finds where the **agent** lost a chance to convert the call, and says what to say instead.
+
+MBA (Business Analytics) final-year project, BITS Pilani WILP.
+
+**Status:** the code is ready; the results of the full run are being added.
+
+## What it does
+
+For each call, a local AI model scores the agent on seven skills as Good, Missed or Not needed:
+
+Understanding the need, Product knowledge, Handling objections, Upselling, Closing, Saving cancellations, and Listening and empathy.
+
+Each score comes with a quote from the call. The code checks that the quote was really said. For every missed skill, it suggests a better line.
+
+## How it works
+
+`Call audio -> Whisper -> Llama 3.1 8B (Ollama) -> SQLite -> Streamlit`
+
+| File | Job |
+|---|---|
+| `config.py` | Settings, read from `.env` |
+| `src/load_data.py` | Gets the calls and agent IDs |
+| `src/transcribe.py` | Audio to text, in speaker order |
+| `src/score_agents.py` | Scores the agent, one skill at a time |
+| `src/validate.py` | Checks that quotes are real |
+| `src/database.py` | Saves `results.db` and `agent_scores.csv` |
+| `prompts/` | The instructions and skill definitions |
+| `dashboard/app.py`, `dashboard/queries.sql` | The dashboard and its SQL |
+
+## Run it
+
+- **Pipeline:** open `notebooks/run_in_colab.ipynb` in Google Colab with a T4 GPU. Run it step by step, or use `python main.py`.
+- **Dashboard:** `pip install -r requirements.txt`, then `streamlit run dashboard/app.py`
+
+Copy `.env.example` to `.env` to change settings. No API keys are needed.
+
+## Limits
+
+- The calls are acted, so the numbers are not findings about a real hotel.
+- Each agent has one hotel call. A scorecard judges that call, not the person.
+- "Converted" means the customer agreed to a booking, a paid upgrade or extra, or a credit or new date instead of cancelling. There is no real sales data, so this project cannot prove that better scores raise conversion.
+- An AI model gave the scores, and they can be wrong.
+
+## Data and licence
+
+AppTek Call-Center Dialogues by AppTek.ai: [dataset](https://huggingface.co/datasets/apptek-com/apptek_callcenter_dialogues), [paper](https://arxiv.org/abs/2604.27543), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Changes made: the audio was transcribed again with Whisper, speaker turns were merged, agents were renumbered, and AI scores were added. The files in `data/` are shared under the same licence. No audio is stored here.

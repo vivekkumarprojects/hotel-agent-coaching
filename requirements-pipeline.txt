@@ -1,0 +1,8 @@
+# For the pipeline (Colab). The dashboard only needs requirements.txt
+faster-whisper
+huggingface_hub
+librosa
+pydantic>=2
+python-dotenv
+requests
+pandas>=2.0
