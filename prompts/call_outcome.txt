@@ -1,0 +1,10 @@
+Decide how this call ended.
+- call_reason: new_booking = no reservation yet and wants one; modify_booking = has a reservation and wants to change it or add to it; cancellation = wants to cancel; service_request = wants a service or event; complaint = unhappy with the hotel; information = only asks questions.
+- outcome: choose one
+  booking = the customer agreed to a new booking or extra nights
+  paid_upgrade_or_extra = the customer agreed to pay for an upgrade or extra
+  saved_as_credit_or_new_date = the customer wanted to cancel but accepted a credit, voucher or new date
+  lost = there was a chance to sell or save the booking, but the customer did not agree
+  no_sales_chance = nothing could be sold or saved, for example only a free request
+- outcome_quote: one short exact quote from the transcript that proves the outcome, without the speaker name.
+- summary: two sentences on what the customer wanted and how the agent handled it. Refer to people by role, never by name.
