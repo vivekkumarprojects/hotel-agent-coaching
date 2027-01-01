@@ -1,5 +1,6 @@
-"""Step 3: a local LLM (Ollama) checks what the agent did, one skill at a time."""
+"""Step 3: code and a local LLM (Ollama) check what the agent did, one skill at a time."""
 import json
+import re
 import subprocess
 import sys
 import time
@@ -11,6 +12,7 @@ from pydantic import BaseModel, ValidationError, create_model
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import config
+from src.patterns import find_phrase, wants_to_cancel
 from src.validate import quote_is_real
 
 
@@ -24,10 +26,6 @@ class Outcome(BaseModel):
 class Objection(BaseModel):
     customer_quote: str
     customer_objected: bool
-
-
-class Advice(BaseModel):
-    say_instead: str
 
 
 def checks_model(n):
@@ -80,49 +78,54 @@ def ask_checked(transcript, question, model, is_ok=lambda a: True, tries=3):
     return answer, False
 
 
-def score_skill(transcript, turns, skill):
-    checks = skill["checks"]
-    question = (f"Skill: {skill['skill']}. Did the agent do these things?\n"
+def ask_ai(transcript, turns, checks):
+    """Returns the agent's words that prove each action, or an empty string. No exact agent quote, no credit."""
+    question = ("Did the agent do these things?\n"
                 + "\n".join(f"{i}. The agent {c['test']}." for i, c in enumerate(checks, 1))
                 + "\nFor each number, give quote_N (the agent's exact words, or \"none\") and then done_N (true or false).")
 
-    def proven(a, i):
-        return getattr(a, f"done_{i}") and quote_is_real(getattr(a, f"quote_{i}"), turns, "Agent")
+    def proof(a, i, c):
+        quote = getattr(a, f"quote_{i}")
+        ok = (getattr(a, f"done_{i}") and quote_is_real(quote, turns, "Agent")
+              and re.search(c.get("must_match", ""), quote, re.I))
+        return quote if ok else ""
 
-    numbers = range(1, len(checks) + 1)
     a, _ = ask_checked(transcript, question, checks_model(len(checks)),
-                       lambda a: all(proven(a, i) or not getattr(a, f"done_{i}") for i in numbers))
-    # No exact agent quote, no credit.
-    return [dict(label=c["label"], done=proven(a, i), quote=getattr(a, f"quote_{i}") if proven(a, i) else "")
-            for i, c in enumerate(checks, 1)]
+                       lambda a: all(proof(a, i, c) or not getattr(a, f"done_{i}") for i, c in enumerate(checks, 1)))
+    return [proof(a, i, c) for i, c in enumerate(checks, 1)]
+
+
+def score_skill(transcript, turns, skill):
+    """Exact phrases are found by code. Judgement calls go to the AI."""
+    quotes = [find_phrase(c["pattern"], turns) if "pattern" in c else "" for c in skill["checks"]]
+    to_ask = [i for i, c in enumerate(skill["checks"]) if c["how"] != "code" and not quotes[i]]
+    if to_ask:
+        for i, quote in zip(to_ask, ask_ai(transcript, turns, [skill["checks"][i] for i in to_ask])):
+            quotes[i] = quote
+    return [dict(label=c["label"], done=bool(q), quote=q, found_by="" if not q else "AI" if i in to_ask else "code",
+                 example="" if q else c["say"]) for i, (c, q) in enumerate(zip(skill["checks"], quotes))]
 
 
 def score_call(turns):
     transcript = "\n".join(f"{t['speaker']}: {t['text']}" for t in turns)
     outcome, ok = ask_checked(transcript, config.OUTCOME_PROMPT.read_text(encoding="utf-8"), Outcome,
                               lambda a: quote_is_real(a.outcome_quote, turns))
-    result = {**outcome.model_dump(), "outcome_quote_real": ok, "skills": []}
+    reason = "cancellation" if wants_to_cancel(turns) else outcome.call_reason
     objection, real = ask_checked(transcript, "Did the customer push back or worry about a price, fee, rule or timing? "
                                   "Copy the customer's exact words as customer_quote, or write \"none\". Then answer customer_objected. "
                                   "A plain question is not an objection.", Objection,
                                   lambda a: not a.customer_objected or quote_is_real(a.customer_quote, turns, "Customer"))
     objected = objection.customer_objected and real
+    result = {**outcome.model_dump(), "call_reason": reason, "outcome_quote_real": ok, "skills": []}
     for skill in json.loads(config.SKILLS.read_text(encoding="utf-8")):
-        reason = outcome.call_reason
         needed = (reason in skill.get("only_if_reason", [reason]) and reason not in skill.get("not_if_reason", [])
                   and (skill.get("only_if") != "objection" or objected))
-        row = dict(skill=skill["skill"], result="Not needed", checks=[], say_instead="",
+        row = dict(skill=skill["skill"], result="Not needed", checks=[],
                    customer_said=objection.customer_quote if skill.get("only_if") and needed else "")
         if needed:
             row["checks"] = score_skill(transcript, turns, skill)
             done = sum(c["done"] for c in row["checks"])
             row["result"] = "Good" if done == len(row["checks"]) else "Partly" if done else "Missed"
-            if row["result"] != "Good":
-                gap = next(t["test"] for t, c in zip(skill["checks"], row["checks"]) if not c["done"])
-                advice, _ = ask_checked(transcript, f"The agent never did this: {gap}.\nWrite say_instead: one short, natural "
-                                        "sentence the agent could have said in this call to do it. Speak to the customer directly. "
-                                        "Do not invent prices or services.", Advice, lambda a: len(a.say_instead) > 15)
-                row["say_instead"] = advice.say_instead
         result["skills"].append(row)
     return result
 

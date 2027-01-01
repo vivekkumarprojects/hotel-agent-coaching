@@ -35,9 +35,10 @@ def main():
         for x in s["skills"]:
             scores.append(dict(call_id=c["call_id"], agent=c["agent"], skill=x["skill"], result=x["result"],
                                actions_done=sum(k["done"] for k in x["checks"]), actions_checked=len(x["checks"]),
-                               customer_said=x["customer_said"], say_instead=x["say_instead"]))
+                               customer_said=x["customer_said"]))
             actions += [dict(call_id=c["call_id"], agent=c["agent"], skill=x["skill"], action=k["label"],
-                             done=int(k["done"]), agent_quote=k["quote"]) for k in x["checks"]]
+                             done=int(k["done"]), agent_quote=k["quote"], found_by=k["found_by"],
+                             example_line=k["example"]) for k in x["checks"]]
         lines += [dict(call_id=c["call_id"], line=i, **x) for i, x in enumerate(t["turns"], 1)]
     if not calls:
         sys.exit("Nothing to save. Run score_agents.py first.")
