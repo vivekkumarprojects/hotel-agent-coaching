@@ -83,7 +83,8 @@ with right:
                 st.text(f"Customer: \"{r.customer_said}\"")
             for x in acts[acts["skill"] == r.skill].itertuples():
                 st.text(f"✓ {x.action}: \"{x.agent_quote}\"" if x.done else f"✗ {x.action}: not found in the call")
-            st.text(f"Could have said: \"{r.say_instead}\"")
+                if x.example_line:
+                    st.text(f"     Example line: \"{x.example_line}\"")
 with st.expander("Full call transcript"):
     for r in q("transcript", call_id=me["call_id"]).itertuples():
         st.text(f"{r.speaker}: {r.text}")
@@ -97,7 +98,7 @@ st.dataframe(table.rename(columns={"agent": "Agent", "converted": "Converted", "
 with st.expander("How this works, and its limits"):
     st.write("**Converted** means the customer agreed to a booking, a paid upgrade or extra, or a credit or new date "
              "instead of cancelling. Calls with no sales chance are not counted.")
-    st.write("**Scoring:** the AI looks for specific actions in each call. An action only counts if the agent's exact words "
+    st.write("**Scoring:** code and an AI model look for specific actions in each call. An action only counts if the agent's exact words "
              "are found in the transcript. All actions done is Good, some is Partly, none is Missed.")
     st.write("**Coach first** picks a missed skill before a partly done one, and the one closest to the sale first.")
     st.write("**Limits:** the calls are acted, and each agent has one hotel call, so a scorecard judges that call, not "

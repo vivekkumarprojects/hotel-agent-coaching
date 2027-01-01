@@ -32,11 +32,11 @@ GROUP BY c.call_id
 ORDER BY c.agent;
 
 -- name: scores
-SELECT agent, call_id, skill, result, customer_said, say_instead
+SELECT agent, call_id, skill, result, customer_said
 FROM scores;
 
 -- name: actions
-SELECT call_id, skill, action, done, agent_quote
+SELECT call_id, skill, action, done, agent_quote, example_line
 FROM actions;
 
 -- name: transcript
