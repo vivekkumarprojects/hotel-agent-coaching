@@ -1,24 +1,145 @@
 [
- {"skill": "Understanding the need", "checks": [
-   {"label": "Asked about the occasion or who is staying", "test": "asked a QUESTION about the reason for the stay, the occasion, or who is travelling"},
-   {"label": "Asked about preferences or budget", "test": "asked a QUESTION about what the customer prefers, such as room type, view, bed, budget or extras"}]},
- {"skill": "Product knowledge", "checks": [
-   {"label": "Gave an exact price, fee or time", "test": "stated an exact price, fee, amount or time"},
-   {"label": "Described specific features or terms", "test": "described specific features of a room or service, or the specific terms of a policy"}]},
- {"skill": "Handling objections", "only_if": "objection", "checks": [
-   {"label": "Explained the reason", "test": "explained WHY the price, fee or rule exists"},
-   {"label": "Offered an option or exception", "test": "offered another option, a discount or an exception to solve the worry"}]},
- {"skill": "Upselling", "not_if_reason": ["cancellation", "complaint"], "checks": [
-   {"label": "Suggested a paid extra on their own", "test": "suggested a PAID upgrade, package or extra before the customer asked about it"},
-   {"label": "Explained why it is worth it", "test": "explained a benefit of a paid upgrade or extra for this customer"}]},
- {"skill": "Closing", "checks": [
-   {"label": "Asked for the decision", "test": "asked the customer directly to decide or go ahead, such as 'Shall I book that for you?'"},
-   {"label": "Repeated the key details", "test": "repeated back the agreed details near the end, such as dates, room, price or refund amount"},
-   {"label": "Said what happens next", "test": "said what happens next, such as a confirmation email or refund date"}]},
- {"skill": "Saving cancellations", "only_if_reason": ["cancellation"], "checks": [
-   {"label": "Offered a credit or new date", "test": "offered a credit, voucher or new date instead of only a refund"},
-   {"label": "Invited the customer back", "test": "encouraged the customer to book or stay again in the future"}]},
- {"skill": "Listening and empathy", "checks": [
-   {"label": "Responded to the customer's situation", "test": "responded to the customer's own situation or feelings in specific words, such as congratulating or sympathising"},
-   {"label": "Checked for other needs", "test": "asked whether the customer needed anything else or had other questions"}]}
+ {
+  "skill": "Understanding the need",
+  "not_if_reason": [
+   "cancellation"
+  ],
+  "checks": [
+   {
+    "label": "Asked about the occasion or who is staying",
+    "how": "ai",
+    "test": "asked a QUESTION about the reason for the stay, the occasion, or who is travelling",
+    "must_match": "how many|who |occasion|celebrat|child|kids|guests|adults|brings you|purpose|reason|anniversary|birthday|famil|special|travel",
+    "say": "Is this trip for a special occasion, and who will be staying with you?"
+   },
+   {
+    "label": "Asked about preferences or budget",
+    "how": "ai",
+    "test": "asked a QUESTION about what the customer prefers, such as room type, view, bed, budget or extras",
+    "must_match": "prefer|what (kind|type|sort)|which|looking for|in mind|budget|would you (like|rather|want)|do you (want|need|have)|interested",
+    "say": "What matters most to you: the view, more space, or the price?"
+   }
+  ]
+ },
+ {
+  "skill": "Product knowledge",
+  "checks": [
+   {
+    "label": "Gave an exact price, fee or time",
+    "how": "code",
+    "pattern": "[$£€]\\s?\\d|\\d+ ?(dollars|pounds|euros|rand|pesos|percent|%|a\\.?m|p\\.?m|days|hours|months|minutes|o'clock)",
+    "say": "The exact price is [price] a night, and that includes [what is included]."
+   },
+   {
+    "label": "Described specific features or terms",
+    "how": "ai",
+    "test": "described specific features of a room or service, or the specific terms of a policy",
+    "say": "That room has [feature], and the policy is [exact terms]."
+   }
+  ]
+ },
+ {
+  "skill": "Handling objections",
+  "only_if": "objection",
+  "checks": [
+   {
+    "label": "Explained the reason",
+    "how": "ai",
+    "test": "explained WHY the price, fee or rule exists",
+    "say": "I understand. The reason for that is [reason]."
+   },
+   {
+    "label": "Offered an option or exception",
+    "how": "ai",
+    "test": "offered another option, a discount or an exception to solve the customer's worry",
+    "say": "Let me see what I can do. Another option would be [option]."
+   }
+  ]
+ },
+ {
+  "skill": "Upselling",
+  "not_if_reason": [
+   "cancellation",
+   "complaint"
+  ],
+  "checks": [
+   {
+    "label": "Suggested a paid extra on their own",
+    "how": "ai",
+    "test": "suggested a PAID upgrade, package or extra before the customer asked about it",
+    "say": "Many guests add [extra] for [price]. Would you like me to include it?"
+   },
+   {
+    "label": "Explained why it is worth it",
+    "how": "ai",
+    "test": "explained a benefit of a PAID upgrade or extra for this customer",
+    "say": "For your occasion, the upgrade would give you [benefit]."
+   }
+  ]
+ },
+ {
+  "skill": "Closing",
+  "checks": [
+   {
+    "label": "Asked for the decision",
+    "how": "code",
+    "pattern": "(would you like|do you want|did you want|want|like|happy for) (me|us) to (?!check|look|see|have a look|explain|go over|tell|find)|(shall|should) (i|we) (?!check|look|see)|would you like to (go|proceed|book|take|add|confirm|reserve|keep|do|upgrade|choose|have|change)|do you want to (go|proceed|book|take|add|confirm|keep|do|upgrade|change)|(would you|do you) (prefer|be open)|would you rather|which (option|one|would you)|are you happy (with|to|for)|want to go ahead|is that something (you|that)|did you want to (?!know|ask)",
+    "say": "Shall I go ahead and confirm that for you now?"
+   },
+   {
+    "label": "Repeated the key details",
+    "how": "code_or_ai",
+    "last_part": 0.5,
+    "pattern": "\\b((just |so )?to (confirm|recap|summari[sz]e|double.?check|go over)|let me (just )?(confirm|recap|summari[sz]e|repeat|go over|read)|i('ll| will) just (confirm|recap|summari[sz]e)|you're all set|so (we have|i have|i've got|you have|you've got|we've got) you)\\b",
+    "say": "So to confirm: [dates], [room], at [price]. Is that right?",
+    "test": "repeated back the agreed details near the end, such as dates, room, price or refund amount",
+    "must_match": "\\d|monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|june|july|august|september|october|november|december|night"
+   },
+   {
+    "label": "Said what happens next",
+    "how": "code",
+    "pattern": "\\b(receive|receiving|send|sent|sending|forward|forwarded|get|email|emailed)\\b.{0,60}\\b(e-?mail|confirmation|receipt|link|inbox|voucher|text message)|\\b(confirmation|refund|credit|e-?mail|takes?|process)\\b.{0,70}\\b(\\d+|few|couple|one|two|three|five|seven|ten|24)\\b.{0,25}\\b(days|hours|minutes)",
+    "say": "You'll get a confirmation email in the next few minutes."
+   }
+  ]
+ },
+ {
+  "skill": "Saving cancellations",
+  "only_if_reason": [
+   "cancellation"
+  ],
+  "checks": [
+   {
+    "label": "Offered a credit or new date",
+    "how": "code",
+    "pattern": "\\bcredits?\\b(?! card)(?! side)|\\bvoucher|\\bre-?schedul(e|ing)|\\bre-?book|\\b(different|another|new|other|later|future) (date|dates|stay|booking)|\\b(change|move|switch|postpone|push|transfer)\\b.{0,20}\\b(date|dates|booking|reservation|stay)",
+    "say": "Instead of a refund, would you like to move your stay to a new date or keep it as credit?"
+   },
+   {
+    "label": "Invited the customer back",
+    "how": "code",
+    "pattern": "\\b(welcom\\w*|host\\w*|see|seeing) you (back|again|soon|another|next|in the future|here|to|at)|look(ing)? forward|next time you|hope(fully)?\\b.{0,45}\\b(welcome|see you|stay with|visit)|come back (to|and|another)|book (with us )?again|stay with us (again|another|in the future|soon|next|at)|book with us any ?time|can't wait to",
+    "say": "We'd love to welcome you another time. When might you be free?"
+   }
+  ]
+ },
+ {
+  "skill": "Listening and empathy",
+  "checks": [
+   {
+    "label": "Responded to the customer's situation",
+    "how": "code_or_ai",
+    "test": "responded to the customer's own situation or feelings in specific words, such as congratulating or sympathising",
+    "pattern": "congratulat|happy (\\w+ )?(anniversary|birthday|honeymoon)|(sorry|sad) (to hear|about (your|that)|for your)|condolence|i can (only )?(imagine|understand)|(completely|totally|absolutely|fully) (understand|get (it|that|why))|sounds (really )?(tough|hard|difficult|exciting|wonderful|amazing|lovely|stressful)|hope (your|she|he|they) .{0,40}(feels?|gets?|better|recover)|how (exciting|lovely|wonderful|romantic)",
+    "say": "I'm sorry to hear that. Let's get this sorted for you.",
+    "must_match": "sorry|congrat|happy|love|hope|understand|excit|glad|wonderful|worr|feel|enjoy|beautiful|nice|special|deserve|stress"
+   },
+   {
+    "label": "Checked for other needs",
+    "how": "code",
+    "pattern": "\\banything else|\\bany(thing)? (other|further|more)\\b.{0,25}(question|concern|request|help|i can|we can|you|need)|\\bany (more |further )?(questions?|concerns?|requests?)\\b|\\bsomething else\\b.{0,20}(i|we|you)\\b|\\bwhat else (can|may|could)|\\belse (i|we|that i|that we|you('d)?) (can|could|may|need|want|like)|\\banything more|\\beverything (you need|you were|for you|for today)",
+    "say": "Is there anything else I can help you with today?"
+   }
+  ]
+ }
 ]
