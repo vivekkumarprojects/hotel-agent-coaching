@@ -1,6 +1,6 @@
 # Hotel Agent Coaching
 
-Listens to hotel call-centre calls, finds where the **agent** lost a chance to convert the call, and says what to say instead.
+Listens to hotel call-centre calls, finds where the **agent** lost a chance to convert the call, and shows what they could say instead.
 
 MBA (Business Analytics) final-year project, BITS Pilani WILP.
 
@@ -8,11 +8,11 @@ MBA (Business Analytics) final-year project, BITS Pilani WILP.
 
 ## What it does
 
-For each call, a local AI model checks whether the agent took specific actions, such as asking for the decision. They are grouped into seven skills, each marked Good, Partly, Missed or Not needed:
+For each call, the tool checks whether the agent took specific actions, such as asking for the decision. They are grouped into seven skills, each marked Good, Partly, Missed or Not needed:
 
 Understanding the need, Product knowledge, Handling objections, Upselling, Closing, Saving cancellations, and Listening and empathy.
 
-**No quote, no credit:** an action only counts if the agent's exact words are found in the transcript. For each gap, the tool suggests a line the agent could have said.
+**No quote, no credit:** an action only counts if the agent's exact words are found in the transcript. For each gap, the dashboard shows an example line the agent could use.
 
 ## How it works
 
@@ -24,9 +24,10 @@ Understanding the need, Product knowledge, Handling objections, Upselling, Closi
 | `src/load_data.py` | Gets the calls and agent IDs |
 | `src/transcribe.py` | Audio to text, in speaker order |
 | `src/score_agents.py` | Checks the agent's actions, one skill at a time |
+| `src/patterns.py` | Finds exact phrases by code, such as a price or "anything else?" |
 | `src/validate.py` | Checks that quotes are real and from the right speaker |
 | `src/database.py` | Saves `results.db` and `agent_scores.csv` |
-| `prompts/` | The instructions and skill definitions |
+| `prompts/` | The AI instructions, the skills, and their phrase patterns |
 | `dashboard/app.py`, `dashboard/queries.sql` | The dashboard and its SQL |
 
 ## Run it
@@ -41,7 +42,7 @@ Copy `.env.example` to `.env` to change settings. No API keys are needed.
 - The calls are acted, so the numbers are not findings about a real hotel.
 - Each agent has one hotel call. A scorecard judges that call, not the person.
 - "Converted" means the customer agreed to a booking, a paid upgrade or extra, or a credit or new date instead of cancelling. There is no real sales data, so this project cannot prove that better scores raise conversion.
-- An AI model gave the scores, and they can be wrong.
+- Code and an AI model find the actions, and both can make mistakes. "Not found" means the tool did not find it, not that it surely did not happen.
 
 ## Data and licence
 
