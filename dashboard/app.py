@@ -10,7 +10,7 @@ import streamlit as st
 HERE = Path(__file__).resolve().parent
 DB = HERE.parent / "data" / "results.db"
 SQL = dict(re.findall(r"-- name: (\w+)\n(.*?;)", (HERE / "queries.sql").read_text(encoding="utf-8"), re.S))
-MARK = {"Good": "✓ Good", "Missed": "✗ Missed", "Not needed": "Not needed"}
+MARK = {"Good": "✓ Good", "Partly": "◐ Partly", "Missed": "✗ Missed", "Not needed": "Not needed"}
 
 st.set_page_config(page_title="Hotel Agent Coaching", layout="wide")
 st.title("Hotel Agent Coaching Dashboard")
@@ -34,55 +34,56 @@ def q(name, **params):
     return query(name, DB.stat().st_mtime, **params)
 
 
-head, mistakes, fix, agents, scores = q("headline").iloc[0], q("mistakes_by_skill"), q("fix_first"), q("agents"), q("scores")
+head, gaps, missed_actions = q("headline").iloc[0], q("gaps_by_skill"), q("missed_actions")
+agents, scores, actions = q("agents"), q("scores"), q("actions")
 skills = list(dict.fromkeys(scores["skill"]))
+agents["share"] = agents["done"] / agents["checked"]
 
 k = st.columns(4)
 k[0].metric("Agents reviewed", int(head.agents))
 k[1].metric("Sales chances converted", f"{int(head.converted)} of {int(head.sales_chances)}")
-k[2].metric("Most common mistake", mistakes.iloc[0]["skill"] if mistakes.iloc[0]["missed"] else "None")
-k[3].metric("Agents missing 2+ skills", int((agents["skills_missed"] >= 2).sum()))
+k[2].metric("Weakest skill", gaps.iloc[0]["skill"])
+k[3].metric("Agents under half of actions", int((agents["share"] < 0.5).sum()))
 
 
-def bar(df, value, title, text):
-    df = df.iloc[::-1]
-    fig = px.bar(df, x=value, y="skill", orientation="h", title=title, text=text)
-    fig.update_traces(marker_color="#2a78d6", textposition="outside", cliponaxis=False, width=0.55)
-    fig.update_layout(height=340, margin=dict(l=0, r=60, t=45, b=0), xaxis_title=None, yaxis_title=None)
-    fig.update_xaxes(visible=False)
+def bar(df, y, value, title):
+    df = df.assign(share=df[value] / df["chances"], text=df[value].astype(str) + " of " + df["chances"].astype(str)).iloc[::-1]
+    fig = px.bar(df, x="share", y=y, orientation="h", title=title, text="text")
+    fig.update_traces(marker_color="#2a78d6", textposition="outside", cliponaxis=False, width=0.55,
+                      hovertemplate="%{y}: %{text}<extra></extra>")
+    fig.update_layout(height=340, margin=dict(l=0, r=70, t=45, b=0), xaxis_title=None, yaxis_title=None)
+    fig.update_xaxes(visible=False, range=[0, 1])
     return fig
 
 
-mistakes["label"] = mistakes["missed"].astype(str) + " of " + mistakes["chances"].astype(str)
 a, b = st.columns(2)
-a.plotly_chart(bar(mistakes, "missed", "Team mistakes: agents who missed each skill", "label"), key="mistakes")
-if fix.empty:
-    b.write("No agent missed a skill.")
-else:
-    b.plotly_chart(bar(fix, "agents", "What to coach first: number of agents", "agents"), key="fix")
+a.plotly_chart(bar(gaps[gaps["chances"] > 0], "skill", "gaps", "Skills with something missing (agents)"), key="gaps")
+b.plotly_chart(bar(missed_actions, "action", "missed", "Actions agents skip most"), key="actions")
 
 st.subheader("Agent scorecard")
 agent = st.selectbox("Agent", agents["agent"])
 me = agents[agents["agent"] == agent].iloc[0]
 mine = scores[scores["call_id"] == me["call_id"]]
+acts = actions[actions["call_id"] == me["call_id"]]
 left, right = st.columns([1, 1.25])
 with left:
     st.write(f"**Converted:** {me['converted']}")
     st.write(f"**Coach first:** {me['fix_first'] or 'Nothing missed'}")
+    st.write(f"**Actions done:** {me['done']} of {me['checked']}")
     st.dataframe(pd.DataFrame({"Skill": mine["skill"], "Result": mine["result"].map(MARK)}), hide_index=True, height=282)
 with right:
-    missed = mine[mine["result"] == "Missed"]
     st.write(f"**The call:** {me['summary']}".replace("$", "\\$"))
-    if missed.empty:
-        st.write("No missed skills found in this call.")
-    for r in missed.sort_values("skill", key=lambda s: s != me["fix_first"]).itertuples():
+    weak = mine[mine["result"].isin(["Missed", "Partly"])]
+    if weak.empty:
+        st.write("No gaps found in this call.")
+    for r in weak.sort_values("skill", key=lambda s: s != me["fix_first"]).itertuples():
         with st.container(border=True):
-            st.write(f"**{r.skill}**")
-            st.text(r.reasoning)
-            if r.quote:
-                st.text(f"From the call: \"{r.quote}\"" + ("" if r.quote_real else "  (quote not found in transcript)"))
-            if r.say_instead:
-                st.text(f"Say instead: \"{r.say_instead}\"")
+            st.write(f"**{r.skill}** ({r.result.lower()})")
+            if r.customer_said:
+                st.text(f"Customer: \"{r.customer_said}\"")
+            for x in acts[acts["skill"] == r.skill].itertuples():
+                st.text(f"✓ {x.action}: \"{x.agent_quote}\"" if x.done else f"✗ {x.action}: not found in the call")
+            st.text(f"Could have said: \"{r.say_instead}\"")
 with st.expander("Full call transcript"):
     for r in q("transcript", call_id=me["call_id"]).itertuples():
         st.text(f"{r.speaker}: {r.text}")
@@ -96,6 +97,8 @@ st.dataframe(table.rename(columns={"agent": "Agent", "converted": "Converted", "
 with st.expander("How this works, and its limits"):
     st.write("**Converted** means the customer agreed to a booking, a paid upgrade or extra, or a credit or new date "
              "instead of cancelling. Calls with no sales chance are not counted.")
-    st.write("**Coach first** picks the missed skill closest to the sale, starting with closing.")
+    st.write("**Scoring:** the AI looks for specific actions in each call. An action only counts if the agent's exact words "
+             "are found in the transcript. All actions done is Good, some is Partly, none is Missed.")
+    st.write("**Coach first** picks a missed skill before a partly done one, and the one closest to the sale first.")
     st.write("**Limits:** the calls are acted, and each agent has one hotel call, so a scorecard judges that call, not "
              "the person. An AI model gave the scores and can be wrong. The data cannot prove that better scores raise conversion.")

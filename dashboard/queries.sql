@@ -4,32 +4,40 @@ SELECT COUNT(DISTINCT agent) AS agents,
        SUM(converted IN ('Yes', 'No')) AS sales_chances
 FROM calls;
 
--- name: mistakes_by_skill
+-- name: gaps_by_skill
 SELECT skill,
-       SUM(result = 'Missed') AS missed,
-       SUM(result IN ('Good', 'Missed')) AS chances
+       SUM(result IN ('Missed', 'Partly')) AS gaps,
+       SUM(result <> 'Not needed') AS chances
 FROM scores
 GROUP BY skill
-ORDER BY missed DESC;
+ORDER BY 1.0 * gaps / MAX(chances, 1) DESC;
 
--- name: fix_first
-SELECT fix_first AS skill, COUNT(*) AS agents
-FROM calls
-WHERE fix_first IS NOT NULL
-GROUP BY fix_first
-ORDER BY agents DESC;
+-- name: missed_actions
+SELECT action, skill,
+       SUM(done = 0) AS missed,
+       COUNT(*) AS chances
+FROM actions
+GROUP BY skill, action
+HAVING missed > 0
+ORDER BY 1.0 * missed / chances DESC
+LIMIT 7;
 
 -- name: agents
-SELECT c.agent, c.call_id, c.converted, c.fix_first, c.call_reason, c.outcome, c.summary, c.outcome_quote,
-       c.outcome_quote_real, SUM(s.result = 'Missed') AS skills_missed
+SELECT c.agent, c.call_id, c.converted, c.fix_first, c.call_reason, c.outcome, c.summary,
+       c.outcome_quote, c.outcome_quote_real,
+       SUM(s.actions_done) AS done, SUM(s.actions_checked) AS checked
 FROM calls c
 JOIN scores s ON s.call_id = c.call_id
 GROUP BY c.call_id
 ORDER BY c.agent;
 
 -- name: scores
-SELECT agent, call_id, skill, result, reasoning, quote, quote_real, say_instead
+SELECT agent, call_id, skill, result, customer_said, say_instead
 FROM scores;
+
+-- name: actions
+SELECT call_id, skill, action, done, agent_quote
+FROM actions;
 
 -- name: transcript
 SELECT speaker, text
