@@ -8,11 +8,11 @@ MBA (Business Analytics) final-year project, BITS Pilani WILP.
 
 ## What it does
 
-For each call, a local AI model scores the agent on seven skills as Good, Missed or Not needed:
+For each call, a local AI model checks whether the agent took specific actions, such as asking for the decision. They are grouped into seven skills, each marked Good, Partly, Missed or Not needed:
 
 Understanding the need, Product knowledge, Handling objections, Upselling, Closing, Saving cancellations, and Listening and empathy.
 
-Each score comes with a quote from the call. The code checks that the quote was really said. For every missed skill, it suggests a better line.
+**No quote, no credit:** an action only counts if the agent's exact words are found in the transcript. For each gap, the tool suggests a line the agent could have said.
 
 ## How it works
 
@@ -23,8 +23,8 @@ Each score comes with a quote from the call. The code checks that the quote was 
 | `config.py` | Settings, read from `.env` |
 | `src/load_data.py` | Gets the calls and agent IDs |
 | `src/transcribe.py` | Audio to text, in speaker order |
-| `src/score_agents.py` | Scores the agent, one skill at a time |
-| `src/validate.py` | Checks that quotes are real |
+| `src/score_agents.py` | Checks the agent's actions, one skill at a time |
+| `src/validate.py` | Checks that quotes are real and from the right speaker |
 | `src/database.py` | Saves `results.db` and `agent_scores.csv` |
 | `prompts/` | The instructions and skill definitions |
 | `dashboard/app.py`, `dashboard/queries.sql` | The dashboard and its SQL |

@@ -16,7 +16,7 @@ LLM_MODEL = os.getenv("LLM_MODEL", "llama3.1:8b")
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434")
 
 DATASET = "apptek-com/apptek_callcenter_dialogues"
-PROMPT_VERSION = "agent-v1"
+PROMPT_VERSION = "agent-v2"
 
 DATA = ROOT / "data"
 WORK = DATA / "work"                 # step outputs, not uploaded to GitHub
