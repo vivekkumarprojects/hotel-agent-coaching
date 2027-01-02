@@ -5,15 +5,29 @@ CANCEL = re.compile(r"(need|want|like|going|calling|wondering|see if|able|inquir
                     r"|(possible|able|like) to (get a )?refund|qualify for a (cancellation )?refund", re.I)
 
 
-def find_phrase(pattern, turns, last_part=1.0):
+def customer_asked_first(quote, turns, topics):
+    """True if the quote is about something the customer had already brought up."""
+    mine = next((i for i, t in enumerate(turns) if t["speaker"] == "Agent" and quote[:60] in t["text"]), len(turns))
+    before = " ".join(t["text"] for t in turns[:mine] if t["speaker"] == "Customer")
+    return any(re.search(x, quote, re.I) and re.search(x, before, re.I) for x in topics)
+
+
+def find_phrase(pattern, turns, asked_topics=()):
     """Returns the agent's words around the first match, or an empty string."""
-    for t in turns[int(len(turns) * (1 - last_part)):]:
+    for t in turns:
         if t["speaker"] != "Agent":
             continue
-        m = re.search(pattern, t["text"].replace("\u2019", "'"), re.I)
-        if m:
-            return around(t["text"], m.start(), m.end())
+        for m in re.finditer(pattern, t["text"].replace("\u2019", "'"), re.I):
+            quote = around(t["text"], m.start(), m.end())
+            if not customer_asked_first(quote, turns, asked_topics):
+                return quote
     return ""
+
+
+def already_told(check, turns):
+    """True if the customer gave the answer without being asked, so the agent had no need to ask."""
+    pattern = check.get("skip_if_customer_said")
+    return bool(pattern) and any(t["speaker"] == "Customer" and re.search(pattern, t["text"], re.I) for t in turns)
 
 
 def around(text, start, end, margin=70):

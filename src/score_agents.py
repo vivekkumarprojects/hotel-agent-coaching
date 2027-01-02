@@ -12,7 +12,7 @@ from pydantic import BaseModel, ValidationError, create_model
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import config
-from src.patterns import find_phrase, wants_to_cancel
+from src.patterns import already_told, customer_asked_first, find_phrase, wants_to_cancel
 from src.validate import quote_is_real
 
 
@@ -53,7 +53,7 @@ def start_ollama():
         except requests.RequestException:
             return False
     if not up():
-        subprocess.Popen(["ollama", "serve"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+        subprocess.Popen(["ollama", "serve"], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
         for _ in range(30):
             if up():
                 break
@@ -96,7 +96,8 @@ def ask_ai(transcript, turns, checks):
     def proof(a, i, c):
         quote = getattr(a, f"quote_{i}")
         ok = (getattr(a, f"done_{i}") and quote_is_real(quote, turns, "Agent")
-              and re.search(c.get("must_match", ""), quote, re.I))
+              and re.search(c.get("must_match", ""), quote, re.I)
+              and not customer_asked_first(quote, turns, c.get("not_if_customer_asked", [])))
         return quote if ok else ""
 
     a, _ = ask_checked(transcript, question, checks_model(len(checks)),
@@ -106,13 +107,13 @@ def ask_ai(transcript, turns, checks):
 
 def score_skill(transcript, turns, skill):
     """Exact phrases are found by code. Judgement calls go to the AI."""
-    quotes = [find_phrase(c["pattern"], turns) if "pattern" in c else "" for c in skill["checks"]]
+    quotes = [find_phrase(c["pattern"], turns, c.get("not_if_customer_asked", [])) if "pattern" in c else "" for c in skill["checks"]]
     to_ask = [i for i, c in enumerate(skill["checks"]) if c["how"] != "code" and not quotes[i]]
     if to_ask:
         for i, quote in zip(to_ask, ask_ai(transcript, turns, [skill["checks"][i] for i in to_ask])):
             quotes[i] = quote
     return [dict(label=c["label"], done=bool(q), quote=q, found_by="" if not q else "AI" if i in to_ask else "code",
-                 example="" if q else c["say"]) for i, (c, q) in enumerate(zip(skill["checks"], quotes))]
+                 example="" if q else c["say"]) for i, (c, q) in enumerate(zip(skill["checks"], quotes)) if q or not already_told(c, turns)]
 
 
 def score_call(turns):
@@ -139,7 +140,7 @@ def score_call(turns):
         if needed:
             row["checks"] = score_skill(transcript, turns, skill)
             done = sum(c["done"] for c in row["checks"])
-            row["result"] = "Good" if done == len(row["checks"]) else "Partly" if done else "Missed"
+            row["result"] = "Not needed" if not row["checks"] else "Good" if done == len(row["checks"]) else "Partly" if done else "Missed"
         result["skills"].append(row)
     return result
 

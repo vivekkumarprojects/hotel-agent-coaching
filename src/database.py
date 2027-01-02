@@ -1,4 +1,5 @@
 """Step 4: save everything to one SQLite file, plus a CSV copy of the scores."""
+import csv
 import json
 import sqlite3
 import sys
@@ -18,19 +19,26 @@ CONVERTED = {"booking": "Yes", "paid_upgrade_or_extra": "Yes", "saved_as_credit_
 
 def main():
     calls, scores, actions, lines = [], [], [], []
+    fixes = {}
+    if config.CORRECTIONS.exists():      # outcomes changed after reading the call
+        with open(config.CORRECTIONS, encoding="utf-8", newline="") as f:
+            fixes = {r["call_id"]: r for r in csv.DictReader(f)}
     for c in json.loads(config.MANIFEST.read_text(encoding="utf-8")):
         path = config.SCORES / f"{c['call_id']}.json"
         if not path.exists():
             print("no scores, left out:", c["call_id"])
             continue
         s = json.loads(path.read_text(encoding="utf-8"))
+        fix = fixes.get(c["call_id"])
+        if fix:
+            s.update(outcome=fix["outcome"], outcome_quote=fix["quote"], outcome_quote_real=True, summary=fix["summary"])
         t = json.loads((config.TRANSCRIPTS / f"{c['call_id']}.json").read_text(encoding="utf-8"))
         gaps = [x["skill"] for want in ("Missed", "Partly")
                 for x in sorted(s["skills"], key=lambda x: COACHING_ORDER.index(x["skill"])) if x["result"] == want]
         calls.append(dict(call_id=c["call_id"], agent=c["agent"], accent=c["accent"], duration_s=t["duration_s"],
                           call_reason=s["call_reason"], outcome=s["outcome"], converted=CONVERTED[s["outcome"]],
                           outcome_quote=s["outcome_quote"], outcome_quote_real=int(s["outcome_quote_real"]),
-                          summary=s["summary"], fix_first=gaps[0] if gaps else None,
+                          summary=s["summary"], corrected=int(bool(fix)), fix_first=gaps[0] if gaps else None,
                           whisper_model=t["whisper_model"], llm_model=s["llm_model"], prompt_version=s["prompt_version"]))
         for x in s["skills"]:
             scores.append(dict(call_id=c["call_id"], agent=c["agent"], skill=x["skill"], result=x["result"],
