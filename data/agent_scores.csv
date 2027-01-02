@@ -1,0 +1,571 @@
+call_id,agent,skill,action,done,agent_quote,found_by,example_line
+en_AU_Hospitality_1585411,Agent 01,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_AU_Hospitality_1585411,Agent 01,Product knowledge,"Gave an exact price, fee or time",1,"On the Sunday, so long as you're out by say maybe 3pm to 5pm, there'll be no issues there.",code,
+en_AU_Hospitality_1585411,Agent 01,Product knowledge,Described specific features or terms,1,"So, we already have shower chairs, we have attachable handlebars for getting in and out of the shower, we also have anti-slip mats already in place in the bathrooms, as well as we can install additional railings around the toilet to help with getting on and off.",AI,
+en_AU_Hospitality_1585411,Agent 01,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_AU_Hospitality_1585411,Agent 01,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_AU_Hospitality_1585411,Agent 01,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_AU_Hospitality_1585411,Agent 01,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_AU_Hospitality_1585411,Agent 01,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_AU_Hospitality_1585411,Agent 01,Listening and empathy,Responded to the customer's situation,1,"So firstly, I'd like to say congratulations to them.",code,
+en_AU_Hospitality_1585411,Agent 01,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_AU_Hospitality_1586372,Agent 02,Product knowledge,"Gave an exact price, fee or time",1,Normally our credit vouchers are valid for 36 months.,code,
+en_AU_Hospitality_1586372,Agent 02,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_AU_Hospitality_1586372,Agent 02,Closing,Asked for the decision,1,Would you be open to a credit so you can actually change the dates or come at a future time?,code,
+en_AU_Hospitality_1586372,Agent 02,Closing,Repeated the key details,1,I will just need to confirm that.,code,
+en_AU_Hospitality_1586372,Agent 02,Closing,Said what happens next,1,And then I can email it through to you. Normally our credit vouchers are valid for 36 months.,code,
+en_AU_Hospitality_1586372,Agent 02,Saving cancellations,Offered a credit or new date,1,Would you be open to a credit so you can actually change the dates or come at a future time?,code,
+en_AU_Hospitality_1586372,Agent 02,Saving cancellations,Invited the customer back,1,you've got the credit voucher which is valid for 36 months and you can book with us anytime.,code,
+en_AU_Hospitality_1586372,Agent 02,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_AU_Hospitality_1586372,Agent 02,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_AU_Hospitality_1593468,Agent 03,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_AU_Hospitality_1593468,Agent 03,Product knowledge,"Gave an exact price, fee or time",1,let me check the availability for you So our standard check-in time is 3 p.m.,code,
+en_AU_Hospitality_1593468,Agent 03,Product knowledge,Described specific features or terms,1,We do have adjoining rooms available. So these rooms are located next to each other with an internal door connecting them. So the internal door can be locked on either side.,AI,
+en_AU_Hospitality_1593468,Agent 03,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_AU_Hospitality_1593468,Agent 03,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_AU_Hospitality_1593468,Agent 03,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_AU_Hospitality_1593468,Agent 03,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_AU_Hospitality_1593468,Agent 03,Closing,Asked for the decision,1,Would you like to go ahead with that?,code,
+en_AU_Hospitality_1593468,Agent 03,Closing,Repeated the key details,1,certainly so we have you arriving for an early check-in at approximately 11 a.,code,
+en_AU_Hospitality_1593468,Agent 03,Closing,Said what happens next,1,that we've reserved for you which is $30 per 24 hour period and you'll receive a confirmation email shortly with all the details I've also added a bottle of champagne to,code,
+en_AU_Hospitality_1593468,Agent 03,Listening and empathy,Responded to the customer's situation,1,"Absolutely, that's completely understandable.",code,
+en_AU_Hospitality_1593468,Agent 03,Listening and empathy,Checked for other needs,1,Is there anything else I can assist you with today?,code,
+en_CA_Hospitality_1587316,Agent 04,Understanding the need,Asked about the occasion or who is staying,1,May I ask what you're celebrating?,AI,
+en_CA_Hospitality_1587316,Agent 04,Understanding the need,Asked about preferences or budget,1,So we have a few options that might suit an anniversary celebration. Can I ask what kind of upgrade you had in mind?,AI,
+en_CA_Hospitality_1587316,Agent 04,Product knowledge,"Gave an exact price, fee or time",1,So your current rate for the King Deluxe room is $225 per night.,code,
+en_CA_Hospitality_1587316,Agent 04,Product knowledge,Described specific features or terms,1,"So it has a separate living area, a city skyline view, and a deep soaking tub. And the honeymoon suite offers a jacuzzi, a balcony overlooking the river, and has complimentary champagne and chocolate strawberries upon arrival.",AI,
+en_CA_Hospitality_1587316,Agent 04,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_CA_Hospitality_1587316,Agent 04,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_CA_Hospitality_1587316,Agent 04,Closing,Asked for the decision,1,"So would you like me to keep the same payment method on file for the Okay,",code,
+en_CA_Hospitality_1587316,Agent 04,Closing,Repeated the key details,1,"so while I'm finalizing the upgrade, would you like me to go over the amenities that's included with your new suite?",code,
+en_CA_Hospitality_1587316,Agent 04,Closing,Said what happens next,1,"I can send you a link to our spa menu, and you can book a treatment directly through your guest",code,
+en_CA_Hospitality_1587316,Agent 04,Listening and empathy,Responded to the customer's situation,1,Oh Congratulations.,code,
+en_CA_Hospitality_1587316,Agent 04,Listening and empathy,Checked for other needs,1,"So just to confirm everything for you, you're upgraded to the honeymoon suite for November 2 to 4.",code,
+en_CA_Hospitality_1588708,Agent 05,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_CA_Hospitality_1588708,Agent 05,Product knowledge,"Gave an exact price, fee or time",1,"So, for the first one, the upgrade would cost an additional $40 a night, and for the luxury suite, it would cost an additional $60 a",code,
+en_CA_Hospitality_1588708,Agent 05,Product knowledge,Described specific features or terms,1,"So, for the first one, the upgrade would cost an additional $40 a night, and for the luxury suite, it would cost an additional $60 a night.",AI,
+en_CA_Hospitality_1588708,Agent 05,Handling objections,Explained the reason,1,The reason for this is because we we have a lot of bookings especially around that time that you're coming for the conference and we need these rooms to be available quickly between stays.,AI,
+en_CA_Hospitality_1588708,Agent 05,Handling objections,Offered an option or exception,1,Let me check about what we have available for discounts.,AI,
+en_CA_Hospitality_1588708,Agent 05,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_CA_Hospitality_1588708,Agent 05,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_CA_Hospitality_1588708,Agent 05,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_CA_Hospitality_1588708,Agent 05,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_CA_Hospitality_1588708,Agent 05,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_CA_Hospitality_1588708,Agent 05,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_CA_Hospitality_1588708,Agent 05,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_CA_Hospitality_1592211,Agent 06,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_CA_Hospitality_1592211,Agent 06,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_CA_Hospitality_1592211,Agent 06,Product knowledge,"Gave an exact price, fee or time",1,"Well, based on what I'm seeing here, you've got the discounted rate of 10%.",code,
+en_CA_Hospitality_1592211,Agent 06,Product knowledge,Described specific features or terms,1,"We definitely do have a continental breakfast, which is already included in the price. So you do have access to that. I would have to ask the kitchen staff if we do have waffles those days, but I believe that we do have a wide variety of different products in our continental breakfast so I'm sure that you will love it.",AI,
+en_CA_Hospitality_1592211,Agent 06,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_CA_Hospitality_1592211,Agent 06,Handling objections,Offered an option or exception,1,"No, what we'll do is we'll just extend it by the extra days, but you'll also get the discount for those days as well. You won't have to make any changes at all.",AI,
+en_CA_Hospitality_1592211,Agent 06,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_CA_Hospitality_1592211,Agent 06,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_CA_Hospitality_1592211,Agent 06,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_CA_Hospitality_1592211,Agent 06,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_CA_Hospitality_1592211,Agent 06,Closing,Said what happens next,1,the request that we have okay so I've got that all squared away and I've sent an email to the email that was provided here on file so you should be receiving that email in,code,
+en_CA_Hospitality_1592211,Agent 06,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_CA_Hospitality_1592211,Agent 06,Listening and empathy,Checked for other needs,1,so I've done everything on my end is there any other questions that we can help you with today,code,
+en_CN_Hospitality_1581920,Agent 07,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_CN_Hospitality_1581920,Agent 07,Product knowledge,"Gave an exact price, fee or time",1,Standard checking is at 3 p.m.,code,
+en_CN_Hospitality_1581920,Agent 07,Product knowledge,Described specific features or terms,1,yes our rooms have tea and coffee and making facilities high dryer and toilet free provided,AI,
+en_CN_Hospitality_1581920,Agent 07,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_CN_Hospitality_1581920,Agent 07,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_CN_Hospitality_1581920,Agent 07,Closing,Asked for the decision,1,Would you like me to link your booking?,code,
+en_CN_Hospitality_1581920,Agent 07,Closing,Repeated the key details,1,Just to summarize your reservation under the name Vela Blanc Reference HTL 9834.,code,
+en_CN_Hospitality_1581920,Agent 07,Closing,Said what happens next,1,Okay confirmed he will receive an update booking email today.,code,
+en_CN_Hospitality_1581920,Agent 07,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_CN_Hospitality_1581920,Agent 07,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_CN_Hospitality_1584532,Agent 08,Product knowledge,"Gave an exact price, fee or time",1,view checking next Friday the 18th check out next Sunday the 20th you pay $300 up from when you book online last month using a Visa card ending in,code,
+en_CN_Hospitality_1584532,Agent 08,Product knowledge,Described specific features or terms,1,it absolutely does let me type in that one moment please okay here we go the reservation is under Linda John double room in the park view checking next Friday the 18th check out next Sunday the 20th you pay $300 up from when you book online last month using a Visa card ending in 6 7 8 9 it's all that correct,AI,
+en_CN_Hospitality_1584532,Agent 08,Handling objections,Explained the reason,1,"So the partial refund is because we held a Parkview room for you. We turned down other guests we wanted, so we charged a small $20 fee to cover that.",AI,
+en_CN_Hospitality_1584532,Agent 08,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_CN_Hospitality_1584532,Agent 08,Closing,Asked for the decision,1,"When you are ready to book next month, do want me to give you a tip.",code,
+en_CN_Hospitality_1584532,Agent 08,Closing,Repeated the key details,1,The reservation is under Linda John double room in the park view checking next Friday the 18th check out next Sunday the 20th you pay $300 up from when you book online last month using a Visa card ending in 6 7 8 9 it's all that correct,AI,
+en_CN_Hospitality_1584532,Agent 08,Closing,Said what happens next,1,"go back to the same car you used, a Visa car ending in 6789, it usually takes 3 to 5 business days. Business days are Monday to Friday, and weekend, Saturday and Sunday doesn't count,",code,
+en_CN_Hospitality_1584532,Agent 08,Saving cancellations,Offered a credit or new date,1,"We do credit for future stays all the time, and the credit will be in your name, and",code,
+en_CN_Hospitality_1584532,Agent 08,Saving cancellations,Invited the customer back,1,Take care of our sister and we can't wait to welcome you to Sunny State Hotel later.,code,
+en_CN_Hospitality_1584532,Agent 08,Listening and empathy,Responded to the customer's situation,1,Oh I'm sorry to hear your pants change.,code,
+en_CN_Hospitality_1584532,Agent 08,Listening and empathy,Checked for other needs,1,"So if you have any questions later, you can reply to that email directly.",code,
+en_CN_Hospitality_1584629,Agent 09,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_CN_Hospitality_1584629,Agent 09,Product knowledge,"Gave an exact price, fee or time",1,well for executive suite guests we can offer a late checkout until like 2 p.m.,code,
+en_CN_Hospitality_1584629,Agent 09,Product knowledge,Described specific features or terms,1,"the upgrade from your current room to the executive suite would be an additional 200 Hong Kong dollars per night and the suite is much larger than the than your current room. It also has a separate living room, a bigger bathroom with a jaguzzi tub and a hot spring tub and you also and you have a very nice view of the Victoria Harbor.",AI,
+en_CN_Hospitality_1584629,Agent 09,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_CN_Hospitality_1584629,Agent 09,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_CN_Hospitality_1584629,Agent 09,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_CN_Hospitality_1584629,Agent 09,Closing,Repeated the key details,1,"Okay, so let me confirm your email address at first.",code,
+en_CN_Hospitality_1584629,Agent 09,Closing,Said what happens next,1,"Okay, so I have just sent the updated confirmation to your email.",code,
+en_CN_Hospitality_1584629,Agent 09,Listening and empathy,Responded to the customer's situation,1,Happy anniversary to you both.,code,
+en_CN_Hospitality_1584629,Agent 09,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_CN_Hospitality_1586217,Agent 10,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_CN_Hospitality_1586217,Agent 10,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_CN_Hospitality_1586217,Agent 10,Product knowledge,"Gave an exact price, fee or time",1,deluxe suit is $80 more per night and includes breakfast and lounge access.,code,
+en_CN_Hospitality_1586217,Agent 10,Product knowledge,Described specific features or terms,1,"We have several upgrade options, city view, lunch, suit, and executive floor.",AI,
+en_CN_Hospitality_1586217,Agent 10,Upselling,Suggested a paid extra on their own,1,Would you like to add late checkout?,code,
+en_CN_Hospitality_1586217,Agent 10,Upselling,Explained why it is worth it,1,deluxe suit is $80 more per night and includes breakfast and lounge access.,AI,
+en_CN_Hospitality_1586217,Agent 10,Closing,Asked for the decision,1,Would you like to add late checkout?,code,
+en_CN_Hospitality_1586217,Agent 10,Closing,Repeated the key details,1,"I found your reservation. A key room from November 8th to November 10th, right?",AI,
+en_CN_Hospitality_1586217,Agent 10,Closing,Said what happens next,1,You will receive your upgrade confirmation soon on your email.,code,
+en_CN_Hospitality_1586217,Agent 10,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_CN_Hospitality_1586217,Agent 10,Listening and empathy,Checked for other needs,1,"So anything else that I can do with,",code,
+en_CN_Hospitality_1589117,Agent 11,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_CN_Hospitality_1589117,Agent 11,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_CN_Hospitality_1589117,Agent 11,Product knowledge,"Gave an exact price, fee or time",1,"The current rate is £160 per night, including Texas.",code,
+en_CN_Hospitality_1589117,Agent 11,Product knowledge,Described specific features or terms,1,We serve a breakfast table by the window. They tend to fill up quickly in the morning.,AI,
+en_CN_Hospitality_1589117,Agent 11,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_CN_Hospitality_1589117,Agent 11,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_CN_Hospitality_1589117,Agent 11,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_CN_Hospitality_1589117,Agent 11,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_CN_Hospitality_1589117,Agent 11,Closing,Asked for the decision,1,Would you like me to We serve a breakfast table by the window.,code,
+en_CN_Hospitality_1589117,Agent 11,Closing,Repeated the key details,1,"So just to confirm, two additional nights,",code,
+en_CN_Hospitality_1589117,Agent 11,Closing,Said what happens next,1,"Yes, I can send you the spa brochure to your room or email it to you.",code,
+en_CN_Hospitality_1589117,Agent 11,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_CN_Hospitality_1589117,Agent 11,Listening and empathy,Checked for other needs,1,Anything else you'd like to add?,code,
+en_GB_Hospitality_1582217,Agent 12,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_Hospitality_1582217,Agent 12,Product knowledge,"Gave an exact price, fee or time",1,The latest you can stay there till it's about 3 30 p.m.,code,
+en_GB_Hospitality_1582217,Agent 12,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_GB_Hospitality_1582217,Agent 12,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_GB_Hospitality_1582217,Agent 12,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_GB_Hospitality_1582217,Agent 12,Closing,Asked for the decision,1,yeah okay do you want me to get the costs for that for you as well,code,
+en_GB_Hospitality_1582217,Agent 12,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_Hospitality_1582217,Agent 12,Closing,Said what happens next,1,Could you just confirm for me that you're OK at the end of the call to get a survey through to your email address that's on file please?,code,
+en_GB_Hospitality_1582217,Agent 12,Listening and empathy,Responded to the customer's situation,1,"Oh Lovely, right. Let's have a look for you. Let's hope let's keep our fingers crossed for you.",AI,
+en_GB_Hospitality_1582217,Agent 12,Listening and empathy,Checked for other needs,1,Would you like anything else from me?,code,
+en_GB_Hospitality_1582380,Agent 13,Understanding the need,Asked about the occasion or who is staying,1,what's the special occasion please so I can look into suitable booking,AI,
+en_GB_Hospitality_1582380,Agent 13,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_Hospitality_1582380,Agent 13,Product knowledge,"Gave an exact price, fee or time",1,"so, my first time customer, yes, the first time customer will give you 10% off this day.",code,
+en_GB_Hospitality_1582380,Agent 13,Product knowledge,Described specific features or terms,1,In the morning we give hard shaped pancakes with Nutella and Jam,AI,
+en_GB_Hospitality_1582380,Agent 13,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_GB_Hospitality_1582380,Agent 13,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_GB_Hospitality_1582380,Agent 13,Closing,Asked for the decision,1,okay so you're the one's honey we do have the honeymoon premium package is that something you're looking forward to,code,
+en_GB_Hospitality_1582380,Agent 13,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_Hospitality_1582380,Agent 13,Closing,Said what happens next,1,So in that case we'll send this email to your email but make sure you put it in your spam box.,code,
+en_GB_Hospitality_1582380,Agent 13,Listening and empathy,Responded to the customer's situation,1,"Sorry about that, there's a glitch in our system,",code,
+en_GB_Hospitality_1582380,Agent 13,Listening and empathy,Checked for other needs,1,"And we'll say anything else that you like, any questions?",code,
+en_GB_Hospitality_1582414,Agent 14,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_Hospitality_1582414,Agent 14,Product knowledge,"Gave an exact price, fee or time",1,The check-in time is 3 p.m.,code,
+en_GB_Hospitality_1582414,Agent 14,Product knowledge,Described specific features or terms,1,"a complementary services is you get them two bottles of water per room, you're staying for one night so that would be you know two per night. So and also we do have a free morning newspaper that would be put on your outside your door each day each morning so on the morning should I say you'll get a complimentary newspaper. We do also have the swimming pool which is included in your room charge. There's also a jacuzzi which operates the swimming pool and the jacuzzi operates until 9 p.m. each night so you'll be able to take advantage of those services. They open at 6 in the morning so it's 6 a.m. until 9 p.m. There's also a gym as well that's included so that's complimentary as well and in your bathroom you will have complimentary toiletries and in the pool they'll be complementary towels and complementary toiletries provided for you to wash off afterwards. We do also have a complementary slippers as well they will be located in the wardrobe in your rooms.",AI,
+en_GB_Hospitality_1582414,Agent 14,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_GB_Hospitality_1582414,Agent 14,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_GB_Hospitality_1582414,Agent 14,Closing,Asked for the decision,1,put on your outside your door each day each morning so on the morning should I say you'll get a complimentary newspaper.,code,
+en_GB_Hospitality_1582414,Agent 14,Closing,Repeated the key details,1,Okay so just to confirm I've booked in your early check-in which would be 11 a.,code,
+en_GB_Hospitality_1582414,Agent 14,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_GB_Hospitality_1582414,Agent 14,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_GB_Hospitality_1582414,Agent 14,Listening and empathy,Checked for other needs,1,"Okie dokie, is there anything else I can help you with today?",code,
+en_GB_Hospitality_1584315,Agent 15,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_Hospitality_1584315,Agent 15,Product knowledge,"Gave an exact price, fee or time",1,700 euros per night well,code,
+en_GB_Hospitality_1584315,Agent 15,Product knowledge,Described specific features or terms,1,"Well, there is, okay. So it has a lounge area with sofa, a large green TV, fully stocked mini bar. We also have, it has a luxury bathroom in with a large walk-in shower and jacuzzi.",AI,
+en_GB_Hospitality_1584315,Agent 15,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_GB_Hospitality_1584315,Agent 15,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_GB_Hospitality_1584315,Agent 15,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_GB_Hospitality_1584315,Agent 15,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_GB_Hospitality_1584315,Agent 15,Closing,Asked for the decision,1,Would you like me to give you a quote for that?,code,
+en_GB_Hospitality_1584315,Agent 15,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_Hospitality_1584315,Agent 15,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_GB_Hospitality_1584315,Agent 15,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_GB_Hospitality_1584315,Agent 15,Listening and empathy,Checked for other needs,1,Is there anything else I can help you with?,code,
+en_GB_Hospitality_1586485,Agent 16,Product knowledge,"Gave an exact price, fee or time",1,"though as for the booking so far that you've made it comes up to a total of $200 for one week However, this is an up upgrade from the previous one you",code,
+en_GB_Hospitality_1586485,Agent 16,Product knowledge,Described specific features or terms,1,So that would be called our Sally suite and are you interested in picking the Sally suite?,AI,
+en_GB_Hospitality_1586485,Agent 16,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_GB_Hospitality_1586485,Agent 16,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_GB_Hospitality_1586485,Agent 16,Closing,Asked for the decision,1,the mornings or we know that our guests don't like to be disturbed so would you like us to do housekeeping in the morning or in the evenings of,code,
+en_GB_Hospitality_1586485,Agent 16,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_Hospitality_1586485,Agent 16,Closing,Said what happens next,1,So I'll go ahead now and cancel that booking for you and you'll get an email confirmation.,code,
+en_GB_Hospitality_1586485,Agent 16,Saving cancellations,Offered a credit or new date,1,"May I ask, is there any, do you want to reschedule and what's the reason for cancelling please?",code,
+en_GB_Hospitality_1586485,Agent 16,Saving cancellations,Invited the customer back,1,"No worries, so have a good day and I look forward to welcoming you to our hotel.",code,
+en_GB_Hospitality_1586485,Agent 16,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_GB_Hospitality_1586485,Agent 16,Listening and empathy,Checked for other needs,1,"Yeah, so would you have any questions or I can go ahead and make that booking fee?",code,
+en_GB_SCT_Hospitality_1589809,Agent 17,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_SCT_Hospitality_1589809,Agent 17,Product knowledge,"Gave an exact price, fee or time",1,It would be an additional £150 for the whole stay.,code,
+en_GB_SCT_Hospitality_1589809,Agent 17,Product knowledge,Described specific features or terms,1,"Well, the standard room is just an ensuite room with a bed and a table, and it's got view over the town. The special room has got a bath in the ensuite as well as a shower and it has a desk and it has a vanity and it has a trouser press and also you have a view out over the countryside which is a bit better. We've got big windows and a balcony so that's a difference.",AI,
+en_GB_SCT_Hospitality_1589809,Agent 17,Upselling,Suggested a paid extra on their own,1,"Okay, well I see you've already paid for the outside room. It would be an additional £150 for the whole stay.",AI,
+en_GB_SCT_Hospitality_1589809,Agent 17,Upselling,Explained why it is worth it,1,"We could offer you champagne and unfortunately unlike the local gin and whiskey it won't be local because it's not quite that warm in the north coast of Scotland But we could we could offer you and yeah, we could offer you some high-quality local snacks a bottle of champagne and What else Just various various goodies for a fee of 50 pounds of that be accessible",AI,
+en_GB_SCT_Hospitality_1589809,Agent 17,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_GB_SCT_Hospitality_1589809,Agent 17,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_SCT_Hospitality_1589809,Agent 17,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_GB_SCT_Hospitality_1589809,Agent 17,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_GB_SCT_Hospitality_1589809,Agent 17,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_GB_SCT_Hospitality_1593041,Agent 18,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_SCT_Hospitality_1593041,Agent 18,Product knowledge,"Gave an exact price, fee or time",1,night before so there's a strong possibility that we can accommodate an 11am check-in.,code,
+en_GB_SCT_Hospitality_1593041,Agent 18,Product knowledge,Described specific features or terms,1,"We offer several complimentary amenities so that includes free high-speed Wi-Fi throughout the hotel, complimentary breakfast from 6.30 to 10 a.m., access to our fitness center and indoor pool, shuttle service to the airport, that's every hour, conserved service for reservations, directions and local recommendations. We also offer free coffee and clean the lobby 24 hours a day.",AI,
+en_GB_SCT_Hospitality_1593041,Agent 18,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_GB_SCT_Hospitality_1593041,Agent 18,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_GB_SCT_Hospitality_1593041,Agent 18,Closing,Asked for the decision,1,"Wonderful, so would you like me to send an updated confirmation email?",code,
+en_GB_SCT_Hospitality_1593041,Agent 18,Closing,Repeated the key details,1,So let me just summarise everything just make sure we're all set from this call.,code,
+en_GB_SCT_Hospitality_1593041,Agent 18,Closing,Said what happens next,1,"Wonderful, so would you like me to send an updated confirmation email?",code,
+en_GB_SCT_Hospitality_1593041,Agent 18,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_GB_SCT_Hospitality_1593041,Agent 18,Listening and empathy,Checked for other needs,1,Is there anything else I can help you with today David?,code,
+en_GB_SCT_Hospitality_1593209,Agent 19,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_GB_SCT_Hospitality_1593209,Agent 19,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_SCT_Hospitality_1593209,Agent 19,Product knowledge,"Gave an exact price, fee or time",1,Breakfast is £15 and that is your choice of continental or standard full English.,code,
+en_GB_SCT_Hospitality_1593209,Agent 19,Product knowledge,Described specific features or terms,1,Now as you are a four day guest you will get this at a discounted 25% price if you wish to take us up in that offer.,AI,
+en_GB_SCT_Hospitality_1593209,Agent 19,Upselling,Suggested a paid extra on their own,1,Now as you are a four day guest you will get this at a discounted 25% price if you wish to take us up in that offer.,AI,
+en_GB_SCT_Hospitality_1593209,Agent 19,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_GB_SCT_Hospitality_1593209,Agent 19,Closing,Asked for the decision,1,So if you want me to add that on to the two days that you have left that would just be an extra,code,
+en_GB_SCT_Hospitality_1593209,Agent 19,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_SCT_Hospitality_1593209,Agent 19,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_GB_SCT_Hospitality_1593209,Agent 19,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_GB_SCT_Hospitality_1593209,Agent 19,Listening and empathy,Checked for other needs,1,And we can just easily update any other charges as well as you go along.,code,
+en_GB_SCT_Hospitality_1593492,Agent 20,Product knowledge,"Gave an exact price, fee or time",1,"policy and our cancellation, you are able to cancel free of charge up until 40 hours before your arrival.",code,
+en_GB_SCT_Hospitality_1593492,Agent 20,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_GB_SCT_Hospitality_1593492,Agent 20,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_GB_SCT_Hospitality_1593492,Agent 20,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_GB_SCT_Hospitality_1593492,Agent 20,Closing,Asked for the decision,1,How would you like me to arrange the refund for yourself?,code,
+en_GB_SCT_Hospitality_1593492,Agent 20,Closing,Repeated the key details,1,"Okay, so Betty, just to confirm, that is your booking for free dates on the 16th of December has been",code,
+en_GB_SCT_Hospitality_1593492,Agent 20,Closing,Said what happens next,1,"So if you are looking to be refunded onto your card, we can refund that it would take between five to seven business days for refunds to be transferred and processed certainly",code,
+en_GB_SCT_Hospitality_1593492,Agent 20,Saving cancellations,Offered a credit or new date,1,"your travel plans have changed so you're looking to cancel rather than to reschedule, is that correct?",code,
+en_GB_SCT_Hospitality_1593492,Agent 20,Saving cancellations,Invited the customer back,1,so thank you very much for choosing to stay off as originally I do hope that we are able to see you again in the near future or at one of our sister hotels.,code,
+en_GB_SCT_Hospitality_1593492,Agent 20,Listening and empathy,Responded to the customer's situation,1,"Okay, I completely understand.",code,
+en_GB_SCT_Hospitality_1593492,Agent 20,Listening and empathy,Checked for other needs,1,"purchase, but it would be provided as a credit for you to use against any other future purchase with yourself, and you then re-credit the points when you've used it again in the",code,
+en_GB_SCT_Hospitality_1593688,Agent 21,Product knowledge,"Gave an exact price, fee or time",1,it's less than 48 hours away.,code,
+en_GB_SCT_Hospitality_1593688,Agent 21,Product knowledge,Described specific features or terms,1,it comes with a lot of Prosecco as well which is quite nice and goes petals on the bed,AI,
+en_GB_SCT_Hospitality_1593688,Agent 21,Closing,Asked for the decision,1,yeah what would you rather towards end of January or beginning February.,code,
+en_GB_SCT_Hospitality_1593688,Agent 21,Closing,Repeated the key details,1,So you'll hear a bit press the hash key just to double check what name is the card under.,code,
+en_GB_SCT_Hospitality_1593688,Agent 21,Closing,Said what happens next,1,"So if you took the refund that would, I would process a refund for you and that would go back into your account within three to five working business days yeah",code,
+en_GB_SCT_Hospitality_1593688,Agent 21,Saving cancellations,Offered a credit or new date,1,rather than you getting a refund you're looking to get a credit,code,
+en_GB_SCT_Hospitality_1593688,Agent 21,Saving cancellations,Invited the customer back,0,,,We'd love to welcome you another time. When might you be free?
+en_GB_SCT_Hospitality_1593688,Agent 21,Listening and empathy,Responded to the customer's situation,1,"Right, okay, I'm sorry to hear that you're looking to cancel it.",code,
+en_GB_SCT_Hospitality_1593688,Agent 21,Listening and empathy,Checked for other needs,1,"you and then what I'll do is upgrade your room to the suite Um, is there anything else I can help you with today?",code,
+en_GB_SCT_Hospitality_1593704,Agent 22,Product knowledge,"Gave an exact price, fee or time",1,"But unfortunately, a refund with less than 24 hours notice that that doesn't fall within our refund policy across the hotel",code,
+en_GB_SCT_Hospitality_1593704,Agent 22,Product knowledge,Described specific features or terms,1,"So that was for a double en suite room. Now, it was just for tonight, wasn't it? Just the single night's day.",AI,
+en_GB_SCT_Hospitality_1593704,Agent 22,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_GB_SCT_Hospitality_1593704,Agent 22,Handling objections,Offered an option or exception,1,So we would keep that as credit on your account for 12 months from today.,AI,
+en_GB_SCT_Hospitality_1593704,Agent 22,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_GB_SCT_Hospitality_1593704,Agent 22,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_SCT_Hospitality_1593704,Agent 22,Closing,Said what happens next,1,"But unfortunately, a refund with less than 24 hours notice that that doesn't fall within our refund policy across the hotel",code,
+en_GB_SCT_Hospitality_1593704,Agent 22,Saving cancellations,Offered a credit or new date,1,So we would keep that as credit on your account for 12 months from today.,code,
+en_GB_SCT_Hospitality_1593704,Agent 22,Saving cancellations,Invited the customer back,1,"me, confirmation that you've got that credited to your account and we look forward to welcoming you at any of our hotels, maybe St Andrews, maybe a different",code,
+en_GB_SCT_Hospitality_1593704,Agent 22,Listening and empathy,Responded to the customer's situation,1,"I'm sorry to hear that, but certainly I'll email you out that, excuse me, confirmation that",code,
+en_GB_SCT_Hospitality_1593704,Agent 22,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_GB_WLS_Hospitality_1581857,Agent 23,Product knowledge,"Gave an exact price, fee or time",1,transferred back so when you initially booked you paid a deposit which is around 10% of the price and then a month later you would charge the full price so,code,
+en_GB_WLS_Hospitality_1581857,Agent 23,Product knowledge,Described specific features or terms,1,"You're going to be cancelling, so that's great you because it means it can you can get pretty much all the money transferred back so when you initially booked you paid a deposit which is around 10% of the price and then a month later you would charge the full price so the deposit unfortunately you won't get back yeah that just goes you know that's to guarantee the booking obviously the booking now hasn't been guaranteed so change you know people who might have booked it haven't been able to et cetera et cetera so unfortunately I can't give you that deposit back everything else that you got you will get back so the booking was 200 pounds I can see on my system here so obviously 10% you paid 20 pounds to pause it initially you won't get that back but you will get the rest of it 180 pounds back into your account If that's what you're looking to do.",AI,
+en_GB_WLS_Hospitality_1581857,Agent 23,Handling objections,Explained the reason,1,Obviously the booking now hasn't been guaranteed so change you know people who might have booked it haven't been able to et cetera et cetera so unfortunately I can't give you that deposit back,AI,
+en_GB_WLS_Hospitality_1581857,Agent 23,Handling objections,Offered an option or exception,1,Yeah we can offer that,AI,
+en_GB_WLS_Hospitality_1581857,Agent 23,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_GB_WLS_Hospitality_1581857,Agent 23,Closing,Repeated the key details,1,"confirmed, you then get an email, you know, say, sorry about your cancellation, just to confirm, your money will be refunded, the amount will be invoiced there and the",code,
+en_GB_WLS_Hospitality_1581857,Agent 23,Closing,Said what happens next,1,"Once you've confirmed, you then get an email, you know, say, sorry about your cancellation, just to confirm, your money",code,
+en_GB_WLS_Hospitality_1581857,Agent 23,Saving cancellations,Offered a credit or new date,1,So you can transfer it to another booking.,code,
+en_GB_WLS_Hospitality_1581857,Agent 23,Saving cancellations,Invited the customer back,0,,,We'd love to welcome you another time. When might you be free?
+en_GB_WLS_Hospitality_1581857,Agent 23,Listening and empathy,Responded to the customer's situation,1,"Yeah, I'm sorry to hear that first of all, but yeah, obviously it's September now, so you are,",code,
+en_GB_WLS_Hospitality_1581857,Agent 23,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_GB_WLS_Hospitality_1587946,Agent 24,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_WLS_Hospitality_1587946,Agent 24,Product knowledge,"Gave an exact price, fee or time",1,Well the standard room is £200 a night and the honeymoon suite is £500 a night but because you are,code,
+en_GB_WLS_Hospitality_1587946,Agent 24,Product knowledge,Described specific features or terms,1,the honeymoon suite oh my goodness sir the difference is immense for starters the room is twice the size it's in the penthouse which is right on the top floor so you'll get wonderful views of the city you'll be able to look out right across the castle into Butte Park you'll be able to see the the principality stadium the angel hotel and St. John's Church yes so you'll have wonderful views you'll have a larger room you will also have a beautiful ensuite bathroom.,AI,
+en_GB_WLS_Hospitality_1587946,Agent 24,Upselling,Suggested a paid extra on their own,1,"Well, despite the fact that there is a concert going on in the Principality Stadium, it is a lesser known band. So we do have, we do happen to have, and this is very unusual, we do happen to have the Honeymoon Suite available, sir.",AI,
+en_GB_WLS_Hospitality_1587946,Agent 24,Upselling,Explained why it is worth it,1,the honeymoon suite oh my goodness sir the difference is immense for starters the room is twice the size it's in the penthouse which is right on the top floor so you'll get wonderful views of the city you'll be able to look out right across the castle into Butte Park you'll be able to see the the principality stadium the angel hotel and St. John's Church yes so you'll have wonderful views you'll have a larger room you will also have a beautiful ensuite bathroom.,AI,
+en_GB_WLS_Hospitality_1587946,Agent 24,Closing,Asked for the decision,1,oh yes yes you will and shall I put you down for 1 p.,code,
+en_GB_WLS_Hospitality_1587946,Agent 24,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_WLS_Hospitality_1587946,Agent 24,Closing,Said what happens next,1,like sir when you when you book your room or finish your booking I can send you a link to the timetable for the water taxi and you can it'll take you over to,code,
+en_GB_WLS_Hospitality_1587946,Agent 24,Listening and empathy,Responded to the customer's situation,1,"Oh, how wonderful, sir.",code,
+en_GB_WLS_Hospitality_1587946,Agent 24,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_GB_WLS_Hospitality_1588715,Agent 25,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_WLS_Hospitality_1588715,Agent 25,Product knowledge,"Gave an exact price, fee or time",1,12 o'clock?,code,
+en_GB_WLS_Hospitality_1588715,Agent 25,Product knowledge,Described specific features or terms,1,So it's a charge of £15 per hour.,AI,
+en_GB_WLS_Hospitality_1588715,Agent 25,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_GB_WLS_Hospitality_1588715,Agent 25,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_GB_WLS_Hospitality_1588715,Agent 25,Closing,Asked for the decision,1,if you you would like us to put them in put put presents in the room for the the couple that's not,code,
+en_GB_WLS_Hospitality_1588715,Agent 25,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_WLS_Hospitality_1588715,Agent 25,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_GB_WLS_Hospitality_1588715,Agent 25,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_GB_WLS_Hospitality_1588715,Agent 25,Listening and empathy,Checked for other needs,1,no problem no problem happy to help is there any more questions,code,
+en_GB_WLS_Hospitality_1593285,Agent 26,Product knowledge,"Gave an exact price, fee or time",1,"However, it's non-refundable, unfortunately, because it is within the 24 hours of staying.",code,
+en_GB_WLS_Hospitality_1593285,Agent 26,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_GB_WLS_Hospitality_1593285,Agent 26,Handling objections,Explained the reason,1,Our prices do fluctuate day to day. You just got to kind of get in at the right time to get the best price.,AI,
+en_GB_WLS_Hospitality_1593285,Agent 26,Handling objections,Offered an option or exception,1,We can still offer you the room if you are able to get here this evening. We'll just keep the booking open until you check in.,AI,
+en_GB_WLS_Hospitality_1593285,Agent 26,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_GB_WLS_Hospitality_1593285,Agent 26,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_GB_WLS_Hospitality_1593285,Agent 26,Closing,Said what happens next,1,"And then you'll get an email through straight away, usually in about five minutes.",code,
+en_GB_WLS_Hospitality_1593285,Agent 26,Saving cancellations,Offered a credit or new date,1,give you a refund but we can cancel your book in and give you sort of a voucher for your next day.,code,
+en_GB_WLS_Hospitality_1593285,Agent 26,Saving cancellations,Invited the customer back,0,,,We'd love to welcome you another time. When might you be free?
+en_GB_WLS_Hospitality_1593285,Agent 26,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_GB_WLS_Hospitality_1593285,Agent 26,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_GB_WLS_Hospitality_1593449,Agent 27,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_GB_WLS_Hospitality_1593449,Agent 27,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_GB_WLS_Hospitality_1593449,Agent 27,Product knowledge,"Gave an exact price, fee or time",1,I could probably do a deal for you actually if you I can give you 10% off to book the extra two days so on top of what you've already paid it'll,code,
+en_GB_WLS_Hospitality_1593449,Agent 27,Product knowledge,Described specific features or terms,1,"It's not majorly different, but it is a bit smaller.",AI,
+en_GB_WLS_Hospitality_1593449,Agent 27,Upselling,Suggested a paid extra on their own,1,I could probably do a deal for you actually if you I can give you 10% off to book the extra two days so on top of what you've already paid it'll be another £80 for the two days,AI,
+en_GB_WLS_Hospitality_1593449,Agent 27,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_GB_WLS_Hospitality_1593449,Agent 27,Closing,Asked for the decision,1,"Yeah, you want to go ahead and change that room and book for four so",code,
+en_GB_WLS_Hospitality_1593449,Agent 27,Closing,Repeated the key details,1,You will get an email shortly to confirm the changes.,code,
+en_GB_WLS_Hospitality_1593449,Agent 27,Closing,Said what happens next,1,You will get an email shortly to confirm the changes.,code,
+en_GB_WLS_Hospitality_1593449,Agent 27,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_GB_WLS_Hospitality_1593449,Agent 27,Listening and empathy,Checked for other needs,1,Is there anything else I can help you with at all?,code,
+en_IE_Hospitality_1586728,Agent 28,Product knowledge,"Gave an exact price, fee or time",1,"Exactly, you could rebook anytime within the next 12 months at any Bullock, Grand Hotel or our partner properties, you wouldn't lose",code,
+en_IE_Hospitality_1586728,Agent 28,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_IE_Hospitality_1586728,Agent 28,Closing,Asked for the decision,1,Would you like me to go ahead and submit that?,code,
+en_IE_Hospitality_1586728,Agent 28,Closing,Repeated the key details,1,Would you like me to go over how the travel credit works just in case?,code,
+en_IE_Hospitality_1586728,Agent 28,Closing,Said what happens next,1,"Lovely, so you'll receive an email from me in a few minutes with a short refund request form.",code,
+en_IE_Hospitality_1586728,Agent 28,Saving cancellations,Offered a credit or new date,1,rates are strictly non-refundable but we do have a policy for partial credit or rescheduling in certain cases.,code,
+en_IE_Hospitality_1586728,Agent 28,Saving cancellations,Invited the customer back,1,for you and I just want to say I'm sorry your trip didn't work out but hopefully we'll have the chance to welcome you another time when things settle down and yeah I I hope we covered,code,
+en_IE_Hospitality_1586728,Agent 28,Listening and empathy,Responded to the customer's situation,1,I completely understand Mr.,code,
+en_IE_Hospitality_1586728,Agent 28,Listening and empathy,Checked for other needs,1,we always try to take the best care of our guests here and so is there anything else I can help you with today?,code,
+en_IE_Hospitality_1586850,Agent 29,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_IE_Hospitality_1586850,Agent 29,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_IE_Hospitality_1586850,Agent 29,Product knowledge,"Gave an exact price, fee or time",1,"You get 25% off our spa, our in-house spa.",code,
+en_IE_Hospitality_1586850,Agent 29,Product knowledge,Described specific features or terms,1,"So you'd be in a slightly, you'd go into a room that isn't the upper premium suite, which would be the premium suite. So it's a bit smaller, but all the humanities are still the same and you get access to the same things and that would be an extra 292 euro a night or together that would be a 584 euro but for the inconvenience of one of the move rooms we'd be happy to do it with 250 euro for you. Sorry for 450 euro for you.",AI,
+en_IE_Hospitality_1586850,Agent 29,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_IE_Hospitality_1586850,Agent 29,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_IE_Hospitality_1586850,Agent 29,Closing,Asked for the decision,1,"Would Would you like, would you like to go ahead with booking that?",code,
+en_IE_Hospitality_1586850,Agent 29,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_IE_Hospitality_1586850,Agent 29,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_IE_Hospitality_1586850,Agent 29,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_IE_Hospitality_1586850,Agent 29,Listening and empathy,Checked for other needs,1,7 lovely that's gone through sir is there anything else I can tell you today mr.,code,
+en_IE_Hospitality_1588779,Agent 30,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_IE_Hospitality_1588779,Agent 30,Product knowledge,"Gave an exact price, fee or time",1,available with a Riverview which the standard standard price on that would be 180 euros as opposed to the 120 that that she's booked for but we can definitely,code,
+en_IE_Hospitality_1588779,Agent 30,Product knowledge,Described specific features or terms,1,it'd be the 20th of November just for one night,AI,
+en_IE_Hospitality_1588779,Agent 30,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_IE_Hospitality_1588779,Agent 30,Upselling,Explained why it is worth it,1,"Obviously all our restaurants and bars will be open during this day and we have our indoor swimming pool which will be available if it's going to be used. It is heated obviously and it's being November it may be a bit chilly but the pool is heated. Our spa is also available obviously anything booked in the spa would be at an additional cost as the rooms are all just bed and breakfast. What we could do for your group is to give you a spare discount, a general spare discount for anybody who wants to book a spare treatment in the spa. We could give a 25% discount for anyone in your group that wishes to book a treatment.",AI,
+en_IE_Hospitality_1588779,Agent 30,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_IE_Hospitality_1588779,Agent 30,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_IE_Hospitality_1588779,Agent 30,Closing,Said what happens next,1,"if you could give me your email address, I'll send out confirmation of everything we've spoken about, the upgrade for your mother's room and",code,
+en_IE_Hospitality_1588779,Agent 30,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_IE_Hospitality_1588779,Agent 30,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_IE_Hospitality_1590972,Agent 31,Product knowledge,"Gave an exact price, fee or time",1,"OK, so so cancelling at this date, you qualify for a 75 percent refund.",code,
+en_IE_Hospitality_1590972,Agent 31,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_IE_Hospitality_1590972,Agent 31,Closing,Asked for the decision,1,do something else maybe move it and what do you think yourself do you do you prefer the refund or would you prefer to look into other options don't,code,
+en_IE_Hospitality_1590972,Agent 31,Closing,Repeated the key details,1,"So to confirm, do you want me to go ahead with that cancellation?",code,
+en_IE_Hospitality_1590972,Agent 31,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_IE_Hospitality_1590972,Agent 31,Saving cancellations,Offered a credit or new date,1,So we can have your details and have the credit there.,code,
+en_IE_Hospitality_1590972,Agent 31,Saving cancellations,Invited the customer back,0,,,We'd love to welcome you another time. When might you be free?
+en_IE_Hospitality_1590972,Agent 31,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_IE_Hospitality_1590972,Agent 31,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_IE_Hospitality_1592987,Agent 32,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_IE_Hospitality_1592987,Agent 32,Product knowledge,"Gave an exact price, fee or time",1,"Well, you see, looking here, the original check-in time is actually 3 p.m.",code,
+en_IE_Hospitality_1592987,Agent 32,Product knowledge,Described specific features or terms,1,"We actually have a lot to offer our guests. So included for all guests, we have free wi-fi throughout the hotel. This is pretty ideal if you're after just traveling you know and of course you know it can be a nightmare trying to set up your data roaming and all that. So you needn't worry we have you covered here.",AI,
+en_IE_Hospitality_1592987,Agent 32,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_IE_Hospitality_1592987,Agent 32,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_IE_Hospitality_1592987,Agent 32,Closing,Asked for the decision,1,Would you like me to make a note to your reservation so I can prioritize this.,code,
+en_IE_Hospitality_1592987,Agent 32,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_IE_Hospitality_1592987,Agent 32,Closing,Said what happens next,1,"Yeah, if you have any more queries, just send us an email.",code,
+en_IE_Hospitality_1592987,Agent 32,Listening and empathy,Responded to the customer's situation,1,"I know, like, often people with kids, they don't want to be up too high. Um, just makes them feel a bit nervous, you know, with the kids being around.",AI,
+en_IE_Hospitality_1592987,Agent 32,Listening and empathy,Checked for other needs,1,No so just going continuing on there about that there's actually something else that I'd like to note here so yeah there is also um a small check-in fee of 25,code,
+en_MX_Hospitality_1584582,Agent 33,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_MX_Hospitality_1584582,Agent 33,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_MX_Hospitality_1584582,Agent 33,Product knowledge,"Gave an exact price, fee or time",1,"So, early check-in, normally our standard check-in in time is 3 p.m.",code,
+en_MX_Hospitality_1584582,Agent 33,Product knowledge,Described specific features or terms,1,"You're in one of our deluxe rooms, right?",AI,
+en_MX_Hospitality_1584582,Agent 33,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_MX_Hospitality_1584582,Agent 33,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_MX_Hospitality_1584582,Agent 33,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_MX_Hospitality_1584582,Agent 33,Closing,Repeated the key details,1,yes yes yes we've got all of that just call or text the next day before to confirm the early checking and we'll make it as smooth as possible I'm,code,
+en_MX_Hospitality_1584582,Agent 33,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_MX_Hospitality_1584582,Agent 33,Listening and empathy,Responded to the customer's situation,1,completely get it and we'll make sure it's quiet,code,
+en_MX_Hospitality_1584582,Agent 33,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_MX_Hospitality_1586735,Agent 34,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_MX_Hospitality_1586735,Agent 34,Product knowledge,"Gave an exact price, fee or time",1,"That one is 6,000 pesos per night but to be honest it's really worth it.",code,
+en_MX_Hospitality_1586735,Agent 34,Product knowledge,Described specific features or terms,1,"The Universe suite includes a larger living area, partial ocean view and a private balcony. The price will be 4,200 mexican pesos per night compared to your current 2,900 mexican pesos per night.",AI,
+en_MX_Hospitality_1586735,Agent 34,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_MX_Hospitality_1586735,Agent 34,Upselling,Explained why it is worth it,1,"The Sky Lounge offers complimentary breakfast, evening cocktails and light snacks throughout the day.",AI,
+en_MX_Hospitality_1586735,Agent 34,Closing,Asked for the decision,1,Would you like me to go ahead and upgrade your reservation to the Oceanfront Master Suite?,code,
+en_MX_Hospitality_1586735,Agent 34,Closing,Repeated the key details,1,You're now in the Oceanfront Master Suite. Check in November first check out November 3rd the total for the two nights will be twelve thousand two hundred Mexican pesos plus taxes which will be charged at the same card on file now,AI,
+en_MX_Hospitality_1586735,Agent 34,Closing,Said what happens next,1,You'll receive a confirmation email shortly.,code,
+en_MX_Hospitality_1586735,Agent 34,Listening and empathy,Responded to the customer's situation,1,"Oh, congratulations, all of you.",code,
+en_MX_Hospitality_1586735,Agent 34,Listening and empathy,Checked for other needs,1,"on Friday anything else you'd like me to arrange, maybe at dinner reservation, at our ocean view",code,
+en_MX_Hospitality_1587300,Agent 35,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_MX_Hospitality_1587300,Agent 35,Product knowledge,"Gave an exact price, fee or time",1,So it would be an additional $180 per night.,code,
+en_MX_Hospitality_1587300,Agent 35,Product knowledge,Described specific features or terms,1,"This features a separate living and dining area. Of course, it's a much larger marble bathroom. We have a soaking tub, a complimentary bottle of premium sparkling in wine upon arrival. And most importantly, this is exclusive access for our executive club launch. This launch includes complimentary breakfast and evening cocktails or appetizers and or appetizers.",AI,
+en_MX_Hospitality_1587300,Agent 35,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_MX_Hospitality_1587300,Agent 35,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_MX_Hospitality_1587300,Agent 35,Closing,Asked for the decision,1,Shall I add that to your reservation right now?,code,
+en_MX_Hospitality_1587300,Agent 35,Closing,Repeated the key details,1,"Your reservation now includes, I'm going to repeat it, executives with upgrade for three nights. You have the Complementary Late Checkout for 1 p.m. instead of 11 a.m. You have a big floral arrangement with personalized car. You have the dinner reservation at our terrace with a city view and a reserved self-parking space.",AI,
+en_MX_Hospitality_1587300,Agent 35,Closing,Said what happens next,1,It's noted in your reservation and I will send an updated confirmation email to your address on VIA.,code,
+en_MX_Hospitality_1587300,Agent 35,Listening and empathy,Responded to the customer's situation,1,"Oh, congratulations on your anniversary.",code,
+en_MX_Hospitality_1587300,Agent 35,Listening and empathy,Checked for other needs,1,Anything else you would like to include before?,code,
+en_MX_Hospitality_1588963,Agent 36,Product knowledge,"Gave an exact price, fee or time",0,,,"The exact price is [price] a night, and that includes [what is included]."
+en_MX_Hospitality_1588963,Agent 36,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_MX_Hospitality_1588963,Agent 36,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_MX_Hospitality_1588963,Agent 36,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_MX_Hospitality_1588963,Agent 36,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_MX_Hospitality_1588963,Agent 36,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_MX_Hospitality_1588963,Agent 36,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_MX_Hospitality_1588963,Agent 36,Saving cancellations,Offered a credit or new date,0,,,"Instead of a refund, would you like to move your stay to a new date or keep it as credit?"
+en_MX_Hospitality_1588963,Agent 36,Saving cancellations,Invited the customer back,0,,,We'd love to welcome you another time. When might you be free?
+en_MX_Hospitality_1588963,Agent 36,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_MX_Hospitality_1588963,Agent 36,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_SG_Hospitality_1588002,Agent 37,Product knowledge,"Gave an exact price, fee or time",1,"Alright, it shows that the cancellations at least 7 days before arrival may be eligible for 50% refund or full credit for future",code,
+en_SG_Hospitality_1588002,Agent 37,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_SG_Hospitality_1588002,Agent 37,Closing,Asked for the decision,1,"Um, so which do you prefer?",code,
+en_SG_Hospitality_1588002,Agent 37,Closing,Repeated the key details,1,"Okay, so to recap, you've cancelled your 12th to 15th November booking, and you receive",code,
+en_SG_Hospitality_1588002,Agent 37,Closing,Said what happens next,1,"Okay, let me take a look. Alright, it shows that the cancellations at least 7 days before arrival may be eligible for 50% refund or full credit for future",code,
+en_SG_Hospitality_1588002,Agent 37,Saving cancellations,Offered a credit or new date,1,"changed unexpectedly, I will check if you can make an exception or issue credit.",code,
+en_SG_Hospitality_1588002,Agent 37,Saving cancellations,Invited the customer back,1,"Sorry that your plans have to change, but hopefully we will see you soon.",code,
+en_SG_Hospitality_1588002,Agent 37,Listening and empathy,Responded to the customer's situation,1,"Okay, sorry to hear that.",code,
+en_SG_Hospitality_1588002,Agent 37,Listening and empathy,Checked for other needs,1,"No problem, anything else you'd like to help.",code,
+en_SG_Hospitality_1588799,Agent 38,Product knowledge,"Gave an exact price, fee or time",1,The voucher options add an extra 10% value as a bonus.,code,
+en_SG_Hospitality_1588799,Agent 38,Product knowledge,Described specific features or terms,1,"We are booked for three nights day, checking it Friday and checking up Monday. in one of our deluxe sea view rooms, correct?",AI,
+en_SG_Hospitality_1588799,Agent 38,Closing,Asked for the decision,1,Would you like the refund back to your original payment method or would you prefer a credit voucher for future stays.,code,
+en_SG_Hospitality_1588799,Agent 38,Closing,Repeated the key details,1,"To recap, your reservation SHR 2197 has been cancelled with no fees and you'll",code,
+en_SG_Hospitality_1588799,Agent 38,Closing,Said what happens next,1,"I'll switch it to a credit voucher. You'll receive it by email within 24 hours, you can redeem it online any time using the code included.",code,
+en_SG_Hospitality_1588799,Agent 38,Saving cancellations,Offered a credit or new date,1,the refund back to your original payment method or would you prefer a credit voucher for future stays.,code,
+en_SG_Hospitality_1588799,Agent 38,Saving cancellations,Invited the customer back,1,We hope to see you again soon.,code,
+en_SG_Hospitality_1588799,Agent 38,Listening and empathy,Responded to the customer's situation,1,I'm sorry to hear that I'm not.,code,
+en_SG_Hospitality_1588799,Agent 38,Listening and empathy,Checked for other needs,1,Anything else I can help you with today?,code,
+en_SG_Hospitality_1592020,Agent 39,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_SG_Hospitality_1592020,Agent 39,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_SG_Hospitality_1592020,Agent 39,Product knowledge,"Gave an exact price, fee or time",1,"email that you're booking for the seven seven days because you paid for $1,200 so if you were to book from Agoda because I do not know whether their",code,
+en_SG_Hospitality_1592020,Agent 39,Product knowledge,Described specific features or terms,1,"However, there seems to be an issue with the bank which is why the payment is on hold and I saw from the system that you only receive the very first email which contains the acknowledgement of your booking but it is not a confirmation of your booking because the payment has not gone through yet so I'm very sorry for this inconvenience.",AI,
+en_SG_Hospitality_1592020,Agent 39,Closing,Asked for the decision,1,Would you like to upgrade the room by paying an additional $50 per person?,code,
+en_SG_Hospitality_1592020,Agent 39,Closing,Repeated the key details,1,dollars so i just want to confirm with you one more time regarding uh regarding the details that you have,code,
+en_SG_Hospitality_1592020,Agent 39,Closing,Said what happens next,1,is why the payment is on hold and I saw from the system that you only receive the very first email which contains the acknowledgement of your booking but it is not a confirmation,code,
+en_SG_Hospitality_1592020,Agent 39,Listening and empathy,Responded to the customer's situation,1,I'm sorry about this problem.,AI,
+en_SG_Hospitality_1592020,Agent 39,Listening and empathy,Checked for other needs,1,so I can help you to book it over here but before that do you have any more questions,code,
+en_SG_Hospitality_1592414,Agent 40,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_SG_Hospitality_1592414,Agent 40,Product knowledge,"Gave an exact price, fee or time",1,"versus the New Year's Eve, the pricing for the upgrade will be an extra $200.",code,
+en_SG_Hospitality_1592414,Agent 40,Product knowledge,Described specific features or terms,1,"Okay, so for our Queen deluxe rooms, the balcony with a balcony and facing the garden, those rooms actually have a buffed up.",AI,
+en_SG_Hospitality_1592414,Agent 40,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_SG_Hospitality_1592414,Agent 40,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_SG_Hospitality_1592414,Agent 40,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_SG_Hospitality_1592414,Agent 40,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_SG_Hospitality_1592414,Agent 40,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_SG_Hospitality_1592414,Agent 40,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_SG_Hospitality_1592414,Agent 40,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_US_Aave_Hospitality_1588851,Agent 41,Product knowledge,"Gave an exact price, fee or time",1,"So the refunds usually take about, I will say about 24 hours to be added back to the car.",code,
+en_US_Aave_Hospitality_1588851,Agent 41,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_US_Aave_Hospitality_1588851,Agent 41,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_US_Aave_Hospitality_1588851,Agent 41,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_US_Aave_Hospitality_1588851,Agent 41,Closing,Asked for the decision,1,"And would you prefer it to be milk, sent to the car, or added to a gift card?",code,
+en_US_Aave_Hospitality_1588851,Agent 41,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_US_Aave_Hospitality_1588851,Agent 41,Closing,Said what happens next,1,"So the refunds usually take about, I will say about 24 hours to be added back to the car.",code,
+en_US_Aave_Hospitality_1588851,Agent 41,Saving cancellations,Offered a credit or new date,1,"do, would you prefer me to cancel the actual refund and apply it as a credit?",code,
+en_US_Aave_Hospitality_1588851,Agent 41,Saving cancellations,Invited the customer back,0,,,We'd love to welcome you another time. When might you be free?
+en_US_Aave_Hospitality_1588851,Agent 41,Listening and empathy,Responded to the customer's situation,1,"No, I totally understand.",code,
+en_US_Aave_Hospitality_1588851,Agent 41,Listening and empathy,Checked for other needs,1,So is there anything else you need as far as the actual cancellation or anything?,code,
+en_US_Aave_Hospitality_1591808,Agent 42,Product knowledge,"Gave an exact price, fee or time",1,"You were supposed to cancel this yesterday, if you want to get 100% back.",code,
+en_US_Aave_Hospitality_1591808,Agent 42,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_US_Aave_Hospitality_1591808,Agent 42,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_US_Aave_Hospitality_1591808,Agent 42,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_US_Aave_Hospitality_1591808,Agent 42,Closing,Said what happens next,1,"It takes seven to 10 business days, so it's not fast.",code,
+en_US_Aave_Hospitality_1591808,Agent 42,Saving cancellations,Offered a credit or new date,1,"What you would call your bank maybe you like if you have a credit union, do you have a credit union?",code,
+en_US_Aave_Hospitality_1591808,Agent 42,Saving cancellations,Invited the customer back,0,,,We'd love to welcome you another time. When might you be free?
+en_US_Aave_Hospitality_1591808,Agent 42,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_US_Aave_Hospitality_1591808,Agent 42,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_US_Aave_Hospitality_1591894,Agent 43,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_US_Aave_Hospitality_1591894,Agent 43,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_US_Aave_Hospitality_1591894,Agent 43,Product knowledge,"Gave an exact price, fee or time",1,because what time breakfast is at seven but your butt better be down here by 11 o'clock because if you ain't down here by 11 o'clock you know they're gonna just,code,
+en_US_Aave_Hospitality_1591894,Agent 43,Product knowledge,Described specific features or terms,1,We got the gym you can get your workout on We got some if you hungry we can get some snacks up in here It's just around the corner from the from the booth you just go talk to the people at the front desk and Then just run the corner from there. They're just right there Just ask them if you need change you can get change from them There's that we got a pool. We got swimming pool You can you can do you can go swimming if you can't can you swim though?,AI,
+en_US_Aave_Hospitality_1591894,Agent 43,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_US_Aave_Hospitality_1591894,Agent 43,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_US_Aave_Hospitality_1591894,Agent 43,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_US_Aave_Hospitality_1591894,Agent 43,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_US_Aave_Hospitality_1591894,Agent 43,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_US_Aave_Hospitality_1591894,Agent 43,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_US_Aave_Hospitality_1591894,Agent 43,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_US_Aave_Hospitality_1591894,Agent 43,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_US_Aave_Hospitality_1591894,Agent 43,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_US_General_Hospitality_1584570,Agent 44,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_US_General_Hospitality_1584570,Agent 44,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_US_General_Hospitality_1584570,Agent 44,Product knowledge,"Gave an exact price, fee or time",1,"basic packages, we also have a single-bed room which is available at a 40% discount.",code,
+en_US_General_Hospitality_1584570,Agent 44,Product knowledge,Described specific features or terms,1,"We have four suites available. One is the honeymoon suite, which comes with an extra large king bed, room service, indoor spa, a lovely balcony overlooking the city, and several other amenities.",AI,
+en_US_General_Hospitality_1584570,Agent 44,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_US_General_Hospitality_1584570,Agent 44,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_US_General_Hospitality_1584570,Agent 44,Closing,Asked for the decision,1,Which one specifically were you interested in?,code,
+en_US_General_Hospitality_1584570,Agent 44,Closing,Repeated the key details,1,which package would you like me to go over again?,code,
+en_US_General_Hospitality_1584570,Agent 44,Closing,Said what happens next,1,I'll go ahead and forward that to your email so you can see what's available and you can make a decision later down,code,
+en_US_General_Hospitality_1584570,Agent 44,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_US_General_Hospitality_1584570,Agent 44,Listening and empathy,Checked for other needs,1,Is there anything else I might be able to help you with today?,code,
+en_US_General_Hospitality_1586593,Agent 45,Understanding the need,Asked about the occasion or who is staying,1,"Now, may I ask what the occasion is so that we may prepare in the event that it's something special?",AI,
+en_US_General_Hospitality_1586593,Agent 45,Understanding the need,Asked about preferences or budget,1,"Would you like me to check availability for one, the other, or for both?",AI,
+en_US_General_Hospitality_1586593,Agent 45,Product knowledge,"Gave an exact price, fee or time",1,could even offer a throw-in even a later checkout at an extra two hours 2 p.m.,code,
+en_US_General_Hospitality_1586593,Agent 45,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_US_General_Hospitality_1586593,Agent 45,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_US_General_Hospitality_1586593,Agent 45,Upselling,Explained why it is worth it,1,"The junior suite is a little larger than your current room. It's gonna include a small like sitting area, kind of like a little bit of a living area room. The deluxe sea view suite has the full ocean view, a private balcony, and it comes with a complimentary bottle of champagne on arrival, but you know it's really the the value of the space and the view every day that you and your partner would be getting for that extra price.",AI,
+en_US_General_Hospitality_1586593,Agent 45,Closing,Asked for the decision,1,Would you like me to arrange anything else for your stay?,code,
+en_US_General_Hospitality_1586593,Agent 45,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_US_General_Hospitality_1586593,Agent 45,Closing,Said what happens next,1,I'll email your updated confirmation shortly.,code,
+en_US_General_Hospitality_1586593,Agent 45,Listening and empathy,Responded to the customer's situation,1,"Oh, congratulations.",code,
+en_US_General_Hospitality_1586593,Agent 45,Listening and empathy,Checked for other needs,1,Would you like me to arrange anything else for your stay?,code,
+en_US_General_Hospitality_1586741,Agent 46,Understanding the need,Asked about the occasion or who is staying,1,How exciting how many years are you celebrating?,AI,
+en_US_General_Hospitality_1586741,Agent 46,Understanding the need,Asked about preferences or budget,1,For 10 years It's a big let's see what we can do to make you feel extra special are you thinking about upgrading to one of our suites or would you like to hear a few different options,AI,
+en_US_General_Hospitality_1586741,Agent 46,Product knowledge,"Gave an exact price, fee or time",1,we have a few lovely options our deluxe suite is available for an extra 150 dollars a night it comes with king-sized bed a spacious lounge area a private,code,
+en_US_General_Hospitality_1586741,Agent 46,Product knowledge,Described specific features or terms,1,it comes with king-sized bed a spacious lounge area a private balcony overlooking the city and the night life.,AI,
+en_US_General_Hospitality_1586741,Agent 46,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_US_General_Hospitality_1586741,Agent 46,Upselling,Explained why it is worth it,1,"Yeah, so with the added cost, you do get VIP lounge access, priority concierge service, and a welcome bottle of champagne to enjoy out on the balcony in your room",AI,
+en_US_General_Hospitality_1586741,Agent 46,Closing,Asked for the decision,1,Is that something you'd be interested in?,code,
+en_US_General_Hospitality_1586741,Agent 46,Closing,Repeated the key details,1,"Oh, geez, okay, to recap here, you're upgrading to the executive suite for $220 extra per night",code,
+en_US_General_Hospitality_1586741,Agent 46,Closing,Said what happens next,1,I will send you a confirmation link right now.,code,
+en_US_General_Hospitality_1586741,Agent 46,Listening and empathy,Responded to the customer's situation,1,Congratulations to you both How exciting how many years are you celebrating?,code,
+en_US_General_Hospitality_1586741,Agent 46,Listening and empathy,Checked for other needs,1,if you don't have any questions then you should be receiving that right now,code,
+en_US_General_Hospitality_1587185,Agent 47,Product knowledge,"Gave an exact price, fee or time",1,event that somebody gets sick or that you cannot make it we do refund 100% of what you spent on that specific stay so,code,
+en_US_General_Hospitality_1587185,Agent 47,Product knowledge,Described specific features or terms,1,It's a balcony facing the water so due to that change um there is going to be an upcharge because you currently had the standard room from the first to the fourth of November and this would be a slight upgrade since it's facing the ocean.,AI,
+en_US_General_Hospitality_1587185,Agent 47,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_US_General_Hospitality_1587185,Agent 47,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_US_General_Hospitality_1587185,Agent 47,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_US_General_Hospitality_1587185,Agent 47,Closing,Repeated the key details,1,And just to confirm for how many people was to say yes,code,
+en_US_General_Hospitality_1587185,Agent 47,Closing,Said what happens next,1,"All right, being that the date is so close, ma'am, the refund policy does not apply to this specific date since it's just two days away, your check-in date.",code,
+en_US_General_Hospitality_1587185,Agent 47,Saving cancellations,Offered a credit or new date,1,you can give me dates that you might be looking into in the future to switch these dates over I could see the availability and if there is any cancellation fee,code,
+en_US_General_Hospitality_1587185,Agent 47,Saving cancellations,Invited the customer back,0,,,We'd love to welcome you another time. When might you be free?
+en_US_General_Hospitality_1587185,Agent 47,Listening and empathy,Responded to the customer's situation,1,I'm so sorry to hear that.,code,
+en_US_General_Hospitality_1587185,Agent 47,Listening and empathy,Checked for other needs,1,yeah Miss Pierce is there anything else that I can assist you with,code,
+en_US_General_Hospitality_1587924,Agent 48,Product knowledge,"Gave an exact price, fee or time",0,,,"The exact price is [price] a night, and that includes [what is included]."
+en_US_General_Hospitality_1587924,Agent 48,Product knowledge,Described specific features or terms,1,"I do show that you have a business suite that has a actual workstation on the inside of it if at any time when you're sharing when you're staying with us if you do not need such A large room you're more than welcome to downsize and get a smaller room, which would be a cheaper fee However, if you choose to keep that room, be advised that sometimes those prices vary during high yield times, such as holidays, and also such as high traffic times of the year, like summertime.",AI,
+en_US_General_Hospitality_1587924,Agent 48,Handling objections,Explained the reason,1,"I do see that there is a bit of a restriction, but I can go ahead and waive that restriction. See, so that we can give you a full refund.",AI,
+en_US_General_Hospitality_1587924,Agent 48,Handling objections,Offered an option or exception,1,"I don't understand why hotels have that type of policy where they will hold your money in reserve for as long as you don't say anything. But here at Holiday Inn, we'd rather give it back to you and give you the use of your money, especially if you're not gonna be able to use it for travel, so that when you are available to use it for travel, you think of Holiday Inn first.",AI,
+en_US_General_Hospitality_1587924,Agent 48,Closing,Asked for the decision,0,,,Shall I go ahead and confirm that for you now?
+en_US_General_Hospitality_1587924,Agent 48,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_US_General_Hospitality_1587924,Agent 48,Closing,Said what happens next,1,"I can go ahead and send a text and also email to you right now, sir.",code,
+en_US_General_Hospitality_1587924,Agent 48,Saving cancellations,Offered a credit or new date,1,it be has had been forgive me sir I'm losing my words here has it been rescheduled.,code,
+en_US_General_Hospitality_1587924,Agent 48,Saving cancellations,Invited the customer back,0,,,We'd love to welcome you another time. When might you be free?
+en_US_General_Hospitality_1587924,Agent 48,Listening and empathy,Responded to the customer's situation,1,"Yes, I totally understand.",code,
+en_US_General_Hospitality_1587924,Agent 48,Listening and empathy,Checked for other needs,1,I do hope that you have a wonderful day and if you have any other questions or have any other travel needs please give us a call at Holiday Inn.,code,
+en_US_Southern_Hospitality_1587836,Agent 49,Product knowledge,"Gave an exact price, fee or time",1,"Well, it is usually 24 hours prior, but it depends on, well, sometimes we'll make an excuse for, you",code,
+en_US_Southern_Hospitality_1587836,Agent 49,Product knowledge,Described specific features or terms,1,we have two honeymoon sweets did you like the one with the Arabian Nights or the safari theme,AI,
+en_US_Southern_Hospitality_1587836,Agent 49,Closing,Asked for the decision,1,um oh and you had the honeymoon suite well let's see what we can do um did you want to try to transfer the dates or get your money back or what did you want to,code,
+en_US_Southern_Hospitality_1587836,Agent 49,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_US_Southern_Hospitality_1587836,Agent 49,Closing,Said what happens next,1,of course now let's see I do need to send you a confirmation oh but my computer froze let's see well let me I'm gonna write this out,code,
+en_US_Southern_Hospitality_1587836,Agent 49,Saving cancellations,Offered a credit or new date,1,honeymoon suite well let's see what we can do um did you want to try to transfer the dates or get your money back or what did you want to do,code,
+en_US_Southern_Hospitality_1587836,Agent 49,Saving cancellations,Invited the customer back,1,this situation why don't we give you an extra three days so you could come back and stay for six days and we will give you the honeymoon suite back and we'll,code,
+en_US_Southern_Hospitality_1587836,Agent 49,Listening and empathy,Responded to the customer's situation,1,You have my condolences.,code,
+en_US_Southern_Hospitality_1587836,Agent 49,Listening and empathy,Checked for other needs,1,Can I do anything more for you?,code,
+en_US_Southern_Hospitality_1588844,Agent 50,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_US_Southern_Hospitality_1588844,Agent 50,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_US_Southern_Hospitality_1588844,Agent 50,Product knowledge,"Gave an exact price, fee or time",1,we do have the check-in starts at 3 o'clock p.,code,
+en_US_Southern_Hospitality_1588844,Agent 50,Product knowledge,Described specific features or terms,1,we do have the check-in starts at 3 o'clock p.m. but we do have an option where you can leave your bags and until check-in time,AI,
+en_US_Southern_Hospitality_1588844,Agent 50,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_US_Southern_Hospitality_1588844,Agent 50,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_US_Southern_Hospitality_1588844,Agent 50,Closing,Asked for the decision,1,Would you like me to use a card that you have on file that you purchased through the reservations,code,
+en_US_Southern_Hospitality_1588844,Agent 50,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_US_Southern_Hospitality_1588844,Agent 50,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_US_Southern_Hospitality_1588844,Agent 50,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_US_Southern_Hospitality_1588844,Agent 50,Listening and empathy,Checked for other needs,1,"yes, I need any other questions, sir, before tomorrow.",code,
+en_US_Southern_Hospitality_1593163,Agent 51,Understanding the need,Asked about the occasion or who is staying,0,,,"Is this trip for a special occasion, and who will be staying with you?"
+en_US_Southern_Hospitality_1593163,Agent 51,Understanding the need,Asked about preferences or budget,0,,,"What matters most to you: the view, more space, or the price?"
+en_US_Southern_Hospitality_1593163,Agent 51,Product knowledge,"Gave an exact price, fee or time",1,want it so you call us by midnight say hey i'm on breakfast delivered by 9 a.m here's what I want and then by 9 a.,code,
+en_US_Southern_Hospitality_1593163,Agent 51,Product knowledge,Described specific features or terms,1,"We have one where it's a menu of different items, probably about 10 to 15 breakfast items. The menu is in your room upon check-in. And what we would like you to do is order the night before if you're gonna use the menu. So we'll have it ready for you in the morning. or you can do the buffet style. So that means you get up, you come down to the common area. We have an area where you could eat and we have an arrangement of different, you know, we have yogurt and oat meals. We got a hot bar, different teas and coffees. Those are the two different types of breakfasts we have.",AI,
+en_US_Southern_Hospitality_1593163,Agent 51,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_US_Southern_Hospitality_1593163,Agent 51,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_US_Southern_Hospitality_1593163,Agent 51,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_US_Southern_Hospitality_1593163,Agent 51,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_US_Southern_Hospitality_1593163,Agent 51,Closing,Asked for the decision,1,Which one does it sound intriguing to you?,code,
+en_US_Southern_Hospitality_1593163,Agent 51,Closing,Repeated the key details,1,"All right, so I have you down in a single room with one bed, are you bringing someone with you",code,
+en_US_Southern_Hospitality_1593163,Agent 51,Closing,Said what happens next,0,,,You'll get a confirmation email in the next few minutes.
+en_US_Southern_Hospitality_1593163,Agent 51,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_US_Southern_Hospitality_1593163,Agent 51,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_ZA_Hospitality_1582360,Agent 52,Understanding the need,Asked about preferences or budget,1,"Do you have any specific themes or preferences like light lunch, former plated meal or a buffet style?",AI,
+en_ZA_Hospitality_1582360,Agent 52,Product knowledge,"Gave an exact price, fee or time",1,attendance to stay and manage the buffet that can be arranged for an additional 400 rand per stock member,code,
+en_ZA_Hospitality_1582360,Agent 52,Product knowledge,Described specific features or terms,1,We handle a variety of corporate events from casual team lunches to full buffets and setups.,AI,
+en_ZA_Hospitality_1582360,Agent 52,Upselling,Suggested a paid extra on their own,0,,,Many guests add [extra] for [price]. Would you like me to include it?
+en_ZA_Hospitality_1582360,Agent 52,Upselling,Explained why it is worth it,0,,,"For your occasion, the upgrade would give you [benefit]."
+en_ZA_Hospitality_1582360,Agent 52,Closing,Asked for the decision,1,can level each dish clearly so everyone knows what's suitable for them would you like me to include at least one vegan entry and one food and free dessert in the menu,code,
+en_ZA_Hospitality_1582360,Agent 52,Closing,Repeated the key details,1,excellent um that will keep it simple and efficient uh would you like me to go over some simple menu ideas based on your team's preferences all,code,
+en_ZA_Hospitality_1582360,Agent 52,Closing,Said what happens next,1,"Excellent, and I can also send you a detailed sample menu via email if you'd like, showing both the standard and premium options side by side.",code,
+en_ZA_Hospitality_1582360,Agent 52,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_ZA_Hospitality_1582360,Agent 52,Listening and empathy,Checked for other needs,0,,,Is there anything else I can help you with today?
+en_ZA_Hospitality_1582879,Agent 53,Product knowledge,"Gave an exact price, fee or time",1,"there is also a small additional charge for canceling the room, which is 250 rand would you like us to deduct it from the refund or Are you going to pay",code,
+en_ZA_Hospitality_1582879,Agent 53,Product knowledge,Described specific features or terms,0,,,"That room has [feature], and the policy is [exact terms]."
+en_ZA_Hospitality_1582879,Agent 53,Closing,Asked for the decision,1,"also a small additional charge for canceling the room, which is 250 rand would you like us to deduct it from the refund or Are you going to pay pay that via EFT?",code,
+en_ZA_Hospitality_1582879,Agent 53,Closing,Repeated the key details,1,Perfect I can do that for you I just quickly want to confirm your your email address so that I can send you all this information and,code,
+en_ZA_Hospitality_1582879,Agent 53,Closing,Said what happens next,1,"usually it appears immediately onto the account, but if you do a direct refund back into your bank account, that usually takes between five to ten business days.",code,
+en_ZA_Hospitality_1582879,Agent 53,Saving cancellations,Offered a credit or new date,1,"open at luckily you fell in a period where the room can still be open to another booking so we will refund you the full amount, but there is also a small additional",code,
+en_ZA_Hospitality_1582879,Agent 53,Saving cancellations,Invited the customer back,1,"Perfect, you are most welcome and we're looking forward to your future visits at Sun City International.",code,
+en_ZA_Hospitality_1582879,Agent 53,Listening and empathy,Responded to the customer's situation,0,,,I'm sorry to hear that. Let's get this sorted for you.
+en_ZA_Hospitality_1582879,Agent 53,Listening and empathy,Checked for other needs,1,perfect is there anything else I can assist you with Miss Poseidon note,code,
+en_ZA_Hospitality_1589076,Agent 54,Product knowledge,"Gave an exact price, fee or time",1,"flexible rates, so you qualify for a full refund if cancelled at least 48 hours before check-in.",code,
+en_ZA_Hospitality_1589076,Agent 54,Product knowledge,Described specific features or terms,1,"we've got del deluxe of family seats sweets with two bedrooms and a kitchenette. It's very great for groups of kids, sorry for groups and also for the kids.",AI,
+en_ZA_Hospitality_1589076,Agent 54,Handling objections,Explained the reason,0,,,I understand. The reason for that is [reason].
+en_ZA_Hospitality_1589076,Agent 54,Handling objections,Offered an option or exception,0,,,Let me see what I can do. Another option would be [option].
+en_ZA_Hospitality_1589076,Agent 54,Closing,Asked for the decision,1,Yes you can we can convert it to a voucher valid for 12 months would you prefer that?,code,
+en_ZA_Hospitality_1589076,Agent 54,Closing,Repeated the key details,0,,,"So to confirm: [dates], [room], at [price]. Is that right?"
+en_ZA_Hospitality_1589076,Agent 54,Closing,Said what happens next,1,"You booked and flexible rates, so you qualify for a full refund if cancelled at least 48 hours before check-in.",code,
+en_ZA_Hospitality_1589076,Agent 54,Saving cancellations,Offered a credit or new date,1,Yes you can we can convert it to a voucher valid for 12 months would you prefer that?,code,
+en_ZA_Hospitality_1589076,Agent 54,Saving cancellations,Invited the customer back,1,I hope you are looking forward to it.,code,
+en_ZA_Hospitality_1589076,Agent 54,Listening and empathy,Responded to the customer's situation,1,i am sorry to hear that let get it sorted so how how can i have your booking reference can,code,
+en_ZA_Hospitality_1589076,Agent 54,Listening and empathy,Checked for other needs,1,We are trying to make every stay seamless and anything else I can assist you with?,code,
