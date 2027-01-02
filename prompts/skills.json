@@ -9,14 +9,15 @@
     "label": "Asked about the occasion or who is staying",
     "how": "ai",
     "test": "asked a QUESTION about the reason for the stay, the occasion, or who is travelling",
-    "must_match": "how many|who |occasion|celebrat|child|kids|guests|adults|brings you|purpose|reason|anniversary|birthday|famil|special|travel",
-    "say": "Is this trip for a special occasion, and who will be staying with you?"
+    "must_match": "\\b(what|who|how many|may i ask|can i ask|are you|is (it|this|that))\\b.{0,60}(occasion|celebrat|child|kids|guests|adults|people|purpose|reason|anniversary|birthday|famil|brings you|years)",
+    "say": "Is this trip for a special occasion, and who will be staying with you?",
+    "skip_if_customer_said": "anniversary|birthday|honeymoon|wedding|special occasion|celebrat|reunion|conference|business trip|my (wife|husband|partner|girlfriend|boyfriend|family|friends?|kids|children|sister|mother|parents)|travell?ing (with|in)|(two|three|four|five|\\d+) (people|adults|guests|of us)"
    },
    {
     "label": "Asked about preferences or budget",
     "how": "ai",
     "test": "asked a QUESTION about what the customer prefers, such as room type, view, bed, budget or extras",
-    "must_match": "prefer|what (kind|type|sort)|which|looking for|in mind|budget|would you (like|rather|want)|do you (want|need|have)|interested",
+    "must_match": "prefer|what (kind|type|sort)|had in mind|looking for|budget|thinking about|for one, the other|would you (like|rather)\\b.{0,70}\\bor\\b",
     "say": "What matters most to you: the view, more space, or the price?"
    }
   ]
@@ -46,13 +47,15 @@
     "label": "Explained the reason",
     "how": "ai",
     "test": "explained WHY the price, fee or rule exists",
-    "say": "I understand. The reason for that is [reason]."
+    "say": "I understand. The reason for that is [reason].",
+    "must_match": "because|reason|due to|hasn't been|fluctuat|cover|so that we|we (held|hold|need)"
    },
    {
     "label": "Offered an option or exception",
     "how": "ai",
     "test": "offered another option, a discount or an exception to solve the customer's worry",
-    "say": "Let me see what I can do. Another option would be [option]."
+    "say": "Let me see what I can do. Another option would be [option].",
+    "must_match": "offer|discount|credit|extend|waive|instead|option|available"
    }
   ]
  },
@@ -65,15 +68,28 @@
   "checks": [
    {
     "label": "Suggested a paid extra on their own",
-    "how": "ai",
+    "how": "code_or_ai",
     "test": "suggested a PAID upgrade, package or extra before the customer asked about it",
-    "say": "Many guests add [extra] for [price]. Would you like me to include it?"
+    "say": "Many guests add [extra] for [price]. Would you like me to include it?",
+    "not_if_customer_asked": [
+     "upgrad",
+     "early check",
+     "late check",
+     "check-?out",
+     "breakfast",
+     "parking",
+     "massage|spa\\b",
+     "champagne",
+     "extend|extra (day|night)|additional night"
+    ],
+    "pattern": "(would you (also )?like (to add|me to add|to include|me to include)|interested in (adding|our|upgrading|a|an)) .{0,30}(late|early|breakfast|parking|spa|massage|champagne|upgrade|package|dinner|suite)|would you (also )?like (an? upgrade|to upgrade)|we (also|do also) (offer|have) .{0,60}(package|massage|champagne|upgrade|late check)"
    },
    {
     "label": "Explained why it is worth it",
     "how": "ai",
     "test": "explained a benefit of a PAID upgrade or extra for this customer",
-    "say": "For your occasion, the upgrade would give you [benefit]."
+    "say": "For your occasion, the upgrade would give you [benefit].",
+    "must_match": "lounge|breakfast|\\bview|larger|bigger|twice|space|includ|complimentary|champagne|cocktail|benefit|access|perfect|enjoy|pool"
    }
   ]
  },
