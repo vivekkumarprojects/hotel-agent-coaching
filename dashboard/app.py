@@ -42,7 +42,7 @@ agents["share"] = agents["done"] / agents["checked"]
 k = st.columns(4)
 k[0].metric("Agents reviewed", int(head.agents))
 k[1].metric("Sales chances converted", f"{int(head.converted)} of {int(head.sales_chances)}")
-k[2].metric("Weakest skill", gaps.iloc[0]["skill"])
+k[2].metric(f"Biggest gap: {gaps.iloc[0]['skill']}", f"{gaps.iloc[0]['gaps']} of {gaps.iloc[0]['chances']}")
 k[3].metric("Agents under half of actions", int((agents["share"] < 0.5).sum()))
 
 
@@ -102,4 +102,5 @@ with st.expander("How this works, and its limits"):
              "are found in the transcript. All actions done is Good, some is Partly, none is Missed.")
     st.write("**Coach first** picks a missed skill before a partly done one, and the one closest to the sale first.")
     st.write("**Limits:** the calls are acted, and each agent has one hotel call, so a scorecard judges that call, not "
-             "the person. An AI model gave the scores and can be wrong. The data cannot prove that better scores raise conversion.")
+             "the person. Code and an AI model found the actions, and both can be wrong: \"not found\" does not prove it was not said. "
+             "Three call outcomes were corrected after reading the calls. The data cannot prove that better scores raise conversion.")
