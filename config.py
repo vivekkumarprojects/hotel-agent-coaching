@@ -16,7 +16,7 @@ LLM_MODEL = os.getenv("LLM_MODEL", "llama3.1:8b")
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434")
 
 DATASET = "apptek-com/apptek_callcenter_dialogues"
-PROMPT_VERSION = "agent-v4"
+PROMPT_VERSION = "agent-v5"
 
 DATA = ROOT / "data"
 WORK = DATA / "work"                 # step outputs, not uploaded to GitHub
@@ -26,6 +26,7 @@ TRANSCRIPT_FILE = DATA / "transcripts.jsonl"   # all transcripts, so scoring can
 SCORES = WORK / "scores"
 DB = DATA / "results.db"
 CSV = DATA / "agent_scores.csv"
+CORRECTIONS = DATA / "corrections.csv"
 SKILLS = ROOT / "prompts" / "skills.json"
 SYSTEM_PROMPT = ROOT / "prompts" / "agent_scoring.txt"
 REASON_PROMPT = ROOT / "prompts" / "call_reason.txt"

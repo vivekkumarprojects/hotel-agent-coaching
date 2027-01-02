@@ -4,7 +4,14 @@ Listens to hotel call-centre calls, finds where the **agent** lost a chance to c
 
 MBA (Business Analytics) final-year project, BITS Pilani WILP.
 
-**Status:** the code is ready; the results of the full run are being added.
+**Live dashboard:** https://hotel-agent-coaching.streamlit.app
+
+## What it found in 54 acted hotel calls
+
+- **Upselling is the biggest gap.** In 30 of the 33 calls where it could apply, something was missing. In 28, no sign was found of the agent suggesting a paid extra on their own.
+- **Few agents ask what the guest wants.** In 30 of 34 calls, no question about preferences or budget was found.
+- **Closing is uneven.** In 33 of 54 calls, the agent missed at least one of three steps: asking for the decision, repeating the details, or saying what happens next.
+- **Most sales chances converted:** 44 of 50. With only 6 lost calls, this sample is too small to show which skills drive conversion.
 
 ## What it does
 
@@ -43,6 +50,7 @@ Copy `.env.example` to `.env` to change settings. No API keys are needed.
 - The calls are acted, so the numbers are not findings about a real hotel.
 - Each agent has one hotel call. A scorecard judges that call, not the person.
 - "Converted" means the customer agreed to a booking, a paid upgrade or extra, or a credit or new date instead of cancelling. There is no real sales data, so this project cannot prove that better scores raise conversion.
+- Three call outcomes were corrected after reading the calls. They are listed in `data/corrections.csv`. The scores have not been checked against a full human review.
 - Code and an AI model find the actions, and both can make mistakes. "Not found" means the tool did not find it, not that it surely did not happen.
 
 ## Data and licence
