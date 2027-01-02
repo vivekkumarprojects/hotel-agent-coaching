@@ -1,0 +1,6 @@
+The customer called to cancel. Decide how this call ended.
+- outcome: choose one
+  saved_as_credit_or_new_date = the customer clearly accepted a credit, voucher or new date
+  lost = the customer took a refund, lost the money, or ended the call without accepting a credit or new date, even if the agent offered one
+- outcome_quote: one short exact quote from the transcript that proves the outcome, without the speaker name.
+- summary: two sentences on what the customer wanted and how the call ended. Refer to people by role, never by name.

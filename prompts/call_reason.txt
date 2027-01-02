@@ -1,0 +1,7 @@
+Why did the customer call? Choose one call_reason.
+- new_booking = has no reservation yet and wants one
+- modify_booking = already has a reservation and wants to change it or add to it, such as an upgrade, extra nights or early check-in
+- cancellation = called to cancel a stay or get a refund
+- service_request = wants a service or event
+- complaint = unhappy with the hotel
+- information = only asks questions
