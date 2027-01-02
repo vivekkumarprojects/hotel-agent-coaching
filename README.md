@@ -26,6 +26,7 @@ Understanding the need, Product knowledge, Handling objections, Upselling, Closi
 | `src/score_agents.py` | Checks the agent's actions, one skill at a time |
 | `src/patterns.py` | Finds exact phrases by code, such as a price or "anything else?" |
 | `src/validate.py` | Checks that quotes are real and from the right speaker |
+| `data/transcripts.jsonl` | Whisper's text of each call, so scoring can be rerun without transcribing. Delete it to transcribe from the audio again |
 | `src/database.py` | Saves `results.db` and `agent_scores.csv` |
 | `prompts/` | The AI instructions, the skills, and their phrase patterns |
 | `dashboard/app.py`, `dashboard/queries.sql` | The dashboard and its SQL |
