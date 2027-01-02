@@ -56,7 +56,22 @@ def is_done(path, call):
     return t["whisper_model"] == config.WHISPER_MODEL and t.get("agent_channel", 1) == call["agent_channel"]
 
 
+def load_saved():
+    """Reuse the transcripts that come with the project."""
+    if config.TRANSCRIPT_FILE.exists():
+        for line in config.TRANSCRIPT_FILE.read_text(encoding="utf-8").splitlines():
+            path = config.TRANSCRIPTS / f"{json.loads(line)['call_id']}.json"
+            if not path.exists():
+                path.write_text(line, encoding="utf-8")
+
+
+def save_all(calls):
+    texts = [json.loads((config.TRANSCRIPTS / f"{c['call_id']}.json").read_text(encoding="utf-8")) for c in calls]
+    config.TRANSCRIPT_FILE.write_text("".join(json.dumps(t, ensure_ascii=False) + "\n" for t in texts), encoding="utf-8")
+
+
 def main():
+    load_saved()
     calls = json.loads(config.MANIFEST.read_text(encoding="utf-8"))
     todo = [c for c in calls if not is_done(config.TRANSCRIPTS / f"{c['call_id']}.json", c)]
     print(f"{len(calls) - len(todo)} already done, {len(todo)} to transcribe", flush=True)
@@ -84,6 +99,7 @@ def main():
                    agent_channel=c["agent_channel"], turns=merge_turns(agent, customer))
         (config.TRANSCRIPTS / f"{c['call_id']}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
         print(f"{i}/{len(todo)} {c['call_id']}", flush=True)
+    save_all(calls)
 
 
 if __name__ == "__main__":

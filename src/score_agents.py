@@ -16,11 +16,20 @@ from src.patterns import find_phrase, wants_to_cancel
 from src.validate import quote_is_real
 
 
-class Outcome(BaseModel):
-    summary: str
+class Reason(BaseModel):
     call_reason: Literal["new_booking", "modify_booking", "cancellation", "service_request", "complaint", "information"]
+
+
+class CancelOutcome(BaseModel):
+    summary: str
     outcome_quote: str
-    outcome: Literal["booking", "paid_upgrade_or_extra", "saved_as_credit_or_new_date", "lost", "no_sales_chance"]
+    outcome: Literal["saved_as_credit_or_new_date", "lost"]
+
+
+class SalesOutcome(BaseModel):
+    summary: str
+    outcome_quote: str
+    outcome: Literal["booking", "paid_upgrade_or_extra", "lost", "no_sales_chance"]
 
 
 class Objection(BaseModel):
@@ -108,9 +117,14 @@ def score_skill(transcript, turns, skill):
 
 def score_call(turns):
     transcript = "\n".join(f"{t['speaker']}: {t['text']}" for t in turns)
-    outcome, ok = ask_checked(transcript, config.OUTCOME_PROMPT.read_text(encoding="utf-8"), Outcome,
+    if wants_to_cancel(turns):
+        reason = "cancellation"
+    else:
+        reason = ask_checked(transcript, config.REASON_PROMPT.read_text(encoding="utf-8"), Reason)[0].call_reason
+    cancelling = reason == "cancellation"
+    prompt = config.CANCEL_PROMPT if cancelling else config.OUTCOME_PROMPT
+    outcome, ok = ask_checked(transcript, prompt.read_text(encoding="utf-8"), CancelOutcome if cancelling else SalesOutcome,
                               lambda a: quote_is_real(a.outcome_quote, turns))
-    reason = "cancellation" if wants_to_cancel(turns) else outcome.call_reason
     objection, real = ask_checked(transcript, "Did the customer push back or worry about a price, fee, rule or timing? "
                                   "Copy the customer's exact words as customer_quote, or write \"none\". Then answer customer_objected. "
                                   "A plain question is not an objection.", Objection,
